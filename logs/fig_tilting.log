@@ -1,0 +1,5 @@
+$\langle\hat n\rangle=0.19$ ($X=0.16$)             theta=-1.8326  <n>=0.1905  p_S=8.8080e-05  p(0)=0.840
+$\langle\hat n\rangle=1/2$                         theta=-1.0986  <n>=0.5000  p_S=2.7435e-03  p(0)=0.667
+optimum, $\langle\hat n\rangle=5$                  theta=-0.1823  <n>=5.0000  p_S=6.6980e-02  p(0)=0.167
+$\langle\hat n\rangle=50$                          theta=-0.0198  <n>=50.0000  p_S=1.7759e-02  p(0)=0.020
+boundary theta_max = 0.0  theta* = -0.1823215567939546  gain 760.4371404202424  exp(KL) = 760.4371404202419  KL = 6.6338934526885005

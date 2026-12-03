@@ -1,0 +1,15 @@
+{'kind': 'real', 'm': 3, 'index': 0, 'degenerate': True, 'trXi': 12.093933043855891, 'fd': 12.093932505354843, 'rel_diff': 4.45265445281161e-08}
+{'kind': 'real', 'm': 3, 'index': 2, 'degenerate': True, 'trXi': 30.920647322490844, 'fd': 30.920646855321365, 'rel_diff': 1.5108657763236083e-08}
+{'kind': 'real', 'm': 3, 'index': 4, 'degenerate': True, 'trXi': 17.84067488293605, 'fd': 17.840674994911154, 'rel_diff': 6.276393997355629e-09}
+{'kind': 'real', 'm': 3, 'index': 6, 'degenerate': True, 'trXi': 37.33752402177265, 'fd': 37.33752309859284, 'rel_diff': 2.4725255246404455e-08}
+{'kind': 'complex', 'm': 5, 'index': 5, 'degenerate': True, 'trXi': 39.86123522874995, 'fd': 39.86123397421437, 'rel_diff': 3.14725715013138e-08}
+{'kind': 'complex', 'm': 5, 'index': 10, 'degenerate': True, 'trXi': 51.30701845210476, 'fd': 51.3070178170949, 'rel_diff': 1.2376666460748617e-08}
+{'kind': 'complex', 'm': 5, 'index': 12, 'degenerate': True, 'trXi': 48.98371414651505, 'fd': 48.98371526042666, 'rel_diff': 2.274044822447515e-08}
+{'kind': 'complex', 'm': 5, 'index': 25, 'degenerate': True, 'trXi': 52.37373735923316, 'fd': 52.37373858165029, 'rel_diff': 2.3340269138350383e-08}
+{'kind': 'complex', 'm': 3, 'index': 0, 'degenerate': False, 'trXi': 10.92344277140275, 'fd': 10.923442547303708, 'rel_diff': 2.051542231104466e-08}
+{'kind': 'complex', 'm': 3, 'index': 1, 'degenerate': False, 'trXi': 27.506772821444457, 'fd': 27.506772576906258, 'rel_diff': 8.890108667234362e-09}
+{'kind': 'complex', 'm': 3, 'index': 2, 'degenerate': False, 'trXi': 16.02088190092674, 'fd': 16.020881681004795, 'rel_diff': 1.3727205850906045e-08}
+{'kind': 'real', 'm': 5, 'index': 1, 'degenerate': False, 'trXi': 38.56586166701871, 'fd': 38.565861417829694, 'rel_diff': 6.4613884803986754e-09}
+{'kind': 'real', 'm': 5, 'index': 2, 'degenerate': False, 'trXi': 36.21684557533095, 'fd': 36.21684531498914, 'rel_diff': 7.188417506923442e-09}
+{'kind': 'real', 'm': 5, 'index': 3, 'degenerate': False, 'trXi': 43.973566545811344, 'fd': 43.9735661652918, 'rel_diff': 8.653370073272757e-09}
+max relative difference 4.45265445281161e-08

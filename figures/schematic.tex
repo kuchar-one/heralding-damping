@@ -1,0 +1,70 @@
+% Fig. 1: heralded preparation (a) and damping as noiseless attenuation (b).
+% Build: pdflatex schematic.tex  ->  schematic.pdf
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{calc,arrows.meta}
+\definecolor{mplblue}{HTML}{1F77B4}
+\newcommand{\bs}{\bm}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize, line cap=round, line join=round,
+    mode/.style={line width=0.6pt},
+    box/.style={draw, line width=0.6pt, fill=black!6, rounded corners=1pt},
+    filt/.style={draw=mplblue, line width=0.6pt, fill=mplblue!12, rounded corners=1pt},
+    word/.style={font=\scriptsize\sffamily, text=black!75},
+    title/.style={font=\footnotesize\sffamily, anchor=west}]
+  % detector: a D-shaped symbol whose flat side faces the incoming mode
+  \newcommand{\detector}[2]{%
+    \fill[black!70] (#1,#2-0.15) -- ++(0.1,0) arc[start angle=-90,end angle=90,radius=0.15] -- ++(-0.1,0) -- cycle;}
+  % squeezed vacuum: an ellipse
+  \newcommand{\squeezed}[2]{%
+    \draw[line width=0.5pt, fill=white, rotate around={30:(#1,#2)}] (#1,#2) ellipse[x radius=0.17, y radius=0.065];}
+
+  % ---------------- (a) ----------------
+  \node[title] at (-0.4,0.62) {(a) heralded preparation};
+  \foreach \y/\r in {0/1, -0.6/2, -1.2/3}{
+    \draw[mode] (0.45,\y) -- (1.4,\y);
+    \squeezed{0.45}{\y}
+    \node[anchor=east] at (0.24,\y) {$r_{\r}$};}
+  \draw[mode] (0.45,-2.0) -- (1.4,-2.0); \squeezed{0.45}{-2.0}
+  \node[anchor=east] at (0.24,-2.0) {$r_{m+1}$};
+  \node at (0.45,-1.55) {$\vdots$};
+  \draw[box] (1.4,0.28) rectangle (2.65,-2.28);
+  \node at (2.025,-1.0) {$U$};
+  \node[word] at (0.35,-2.52) {squeezers};
+  \node[word] at (2.025,-2.52) {interferometer};
+  % signal mode
+  \draw[mode, -{Latex[length=4pt]}] (2.65,0) -- (8.0,0);
+  \node[anchor=south] at (7.05,0.02) {$\propto\langle\bs n|\tilde G_{A,\bs\beta}\rangle$};
+  \node[anchor=south, word] at (4.55,0.04) {signal};
+  % heralding modes
+  \foreach \y/\j in {-0.6/1, -1.2/2, -2.0/m}{
+    \draw[mode] (2.65,\y) -- (5.85,\y);
+    \detector{5.85}{\y}
+    \node[anchor=west] at (6.2,\y) {$n_{\j}$};}
+  \node at (4.55,-1.55) {$\vdots$};
+  \node at (6.35,-1.55) {$\vdots$};
+  \draw[densely dashed, line width=0.5pt] (3.4,0.3) -- (3.4,-2.3);
+  \node[anchor=north] at (3.4,-2.3) {$|\tilde G_{A,\bs\beta}\rangle$};
+  \node[word] at (5.95,-2.52) {PNR detectors};
+
+  % ---------------- (b) ----------------
+  \begin{scope}[yshift=-3.7cm]
+  \node[title] at (-0.4,0.62) {(b) damping};
+  \draw[box] (0.3,0.28) rectangle (1.75,-1.8);
+  \node[word] at (1.025,-0.45) {source};
+  \node at (1.025,-0.9) {$|\tilde G_{A,\bs\beta}\rangle$};
+  \draw[mode, -{Latex[length=4pt]}] (1.75,0) -- (8.0,0);
+  \node[anchor=south, word] at (6.85,0.04) {same heralded state};
+  \foreach \y/\j in {-0.6/1, -1.52/m}{
+    \draw[mode] (1.75,\y) -- (5.85,\y);
+    \draw[filt] (2.4,\y+0.2) rectangle (3.8,\y-0.2);
+    \node at (3.1,\y) {$e^{-\gamma_{\j}\hat n_{\j}}$};
+    \detector{5.85}{\y}
+    \node[anchor=west] at (6.2,\y) {$n_{\j}$};}
+  \node at (3.1,-1.03) {$\vdots$};
+  \node at (6.35,-1.03) {$\vdots$};
+  \draw[mplblue, densely dashed, line width=0.6pt, rounded corners=2pt] (0.12,0.42) rectangle (4.0,-1.96);
+  \node[anchor=north, text=mplblue] at (2.06,-1.98) {$=$ source $|\tilde G_{\Lambda_\gamma A\Lambda_\gamma,\Lambda_\gamma\bs\beta}\rangle$};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

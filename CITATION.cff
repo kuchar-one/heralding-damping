@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "heralding-damping: Code and data"
+type: software
+authors:
+  - family-names: "Kuchař"
+    given-names: "Vojtěch"
+  - family-names: "Fiurášek"
+    given-names: "Jaromír"
+license: MIT
+repository-code: "https://github.com/kuchar-one/heralding-damping"
+preferred-citation:
+  type: article
+  title: "Efficient maximization of the heralding probability of non-Gaussian state preparation"
+  authors:
+    - family-names: "Kuchař"
+      given-names: "Vojtěch"
+    - family-names: "Fiurášek"
+      given-names: "Jaromír"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.36011"
+      description: "arXiv preprint"
+    - type: doi
+      value: "10.48550/arXiv.2611.36011"
+      description: "DOI of the arXiv preprint"
+  url: "https://arxiv.org/abs/2611.36011"

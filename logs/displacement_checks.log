@@ -1,0 +1,13 @@
+1 normal-mode product, 20 sources: deviation               below 1e-12
+2 one-photon amplitudes, 20 sources: deviation             below 1e-12
+3 squeezer for B_00 = 0, 14 sources: state deviation       below 1e-03
+  herald statistics of B and B', 14 sources: deviation     below 1e-05
+  one instance at the Fock cutoff 14: deviation            below 1e-04
+  one instance at the Fock cutoff 20: deviation            below 1e-06
+  one instance at the Fock cutoff 28: deviation            below 1e-08
+  one instance at the Fock cutoff 40: deviation            below 1e-12
+4 displaced norm of Eq. (2), 16 sources: deviation         below 1e-05
+5 exponential tilt of Eq. (11), 10 sources: deviation      below 1e-08
+6 weights of a displaced source, patterns up to (4,4):     positive
+
+all checks passed

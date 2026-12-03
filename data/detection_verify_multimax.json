@@ -1,0 +1,271 @@
+[
+ {
+  "case": [
+   -0.8,
+   3.0,
+   4,
+   0.3,
+   10
+  ],
+  "n_max": 2,
+  "maxima": [
+   {
+    "theta": [
+     -1.103238595,
+     -2.4138980828
+    ],
+    "lnp_float": -8.232848644949156,
+    "lnp_mp": -8.232848644764786,
+    "kind": "boundary",
+    "corner": true,
+    "dB": 9.999999999999979,
+    "feasible_neighbours": 30,
+    "max_neighbour_minus_max": -0.0016720675481405323
+   },
+   {
+    "theta": [
+     -2.4138980828,
+     -1.103238595
+    ],
+    "lnp_float": -8.232848644949394,
+    "lnp_mp": -8.232848644764786,
+    "kind": "boundary",
+    "corner": true,
+    "dB": 9.99999999999999,
+    "feasible_neighbours": 30,
+    "max_neighbour_minus_max": -0.0016720675481405323
+   }
+  ],
+  "axis_point": {
+   "theta": [
+    -1.7363424576566455,
+    -1.7363424576566455
+   ],
+   "lnp_float": -8.520830989027349,
+   "lnp_mp": -8.520830989027356
+  }
+ },
+ {
+  "case": [
+   -0.8,
+   3.0,
+   4,
+   0.3,
+   null
+  ],
+  "n_max": 2,
+  "maxima": [
+   {
+    "theta": [
+     -1.2237593096,
+     -1.6950047967
+    ],
+    "lnp_float": -4.474809987908205,
+    "lnp_mp": -4.474809987908209,
+    "kind": "interior",
+    "corner": false,
+    "dB": 21.127996844105517,
+    "feasible_neighbours": 72,
+    "max_neighbour_minus_max": -2.6336009995020504e-07
+   },
+   {
+    "theta": [
+     -1.6950047967,
+     -1.2237593096
+    ],
+    "lnp_float": -4.47480998790821,
+    "lnp_mp": -4.474809987908209,
+    "kind": "interior",
+    "corner": false,
+    "dB": 21.127996844105294,
+    "feasible_neighbours": 72,
+    "max_neighbour_minus_max": -2.6336009995020504e-07
+   }
+  ],
+  "axis_point": {
+   "theta": [
+    -1.4571550287231931,
+    -1.4571550287231931
+   ],
+   "lnp_float": -4.478304462483727,
+   "lnp_mp": -4.4783044624837345
+  }
+ },
+ {
+  "case": [
+   -0.8,
+   3.0,
+   8,
+   0.55,
+   10
+  ],
+  "n_max": 3,
+  "maxima": [
+   {
+    "theta": [
+     -2.4138980745,
+     -1.1032386022
+    ],
+    "lnp_float": -10.888463959668412,
+    "lnp_mp": -10.888463959251846,
+    "kind": "boundary",
+    "corner": true,
+    "dB": 9.999999999999975,
+    "feasible_neighbours": 30,
+    "max_neighbour_minus_max": -0.0012082321159549991
+   },
+   {
+    "theta": [
+     -1.1032386022,
+     -2.4138980745
+    ],
+    "lnp_float": -10.888463959668522,
+    "lnp_mp": -10.888463959251846,
+    "kind": "boundary",
+    "corner": true,
+    "dB": 9.99999999999992,
+    "feasible_neighbours": 30,
+    "max_neighbour_minus_max": -0.0012082321159549991
+   },
+   {
+    "theta": [
+     -1.7363424577,
+     -1.7363424577
+    ],
+    "lnp_float": -10.906634893566476,
+    "lnp_mp": -10.906634894507533,
+    "kind": "boundary",
+    "corner": false,
+    "dB": 9.99999999999995,
+    "feasible_neighbours": 35,
+    "max_neighbour_minus_max": -0.001337171792703984
+   }
+  ],
+  "axis_point": {
+   "theta": [
+    -1.7363424576566455,
+    -1.7363424576566455
+   ],
+   "lnp_float": -10.906634893566487,
+   "lnp_mp": -10.906634893566498
+  }
+ },
+ {
+  "case": [
+   -0.8,
+   16.0,
+   24,
+   0.85,
+   9
+  ],
+  "n_max": 3,
+  "maxima": [
+   {
+    "theta": [
+     -4.1078087647,
+     -2.1823982446
+    ],
+    "lnp_float": -18.88771275124544,
+    "lnp_mp": -18.88771275236747,
+    "kind": "boundary",
+    "corner": true,
+    "dB": 8.999999999999979,
+    "feasible_neighbours": 35,
+    "max_neighbour_minus_max": -0.0012539701714437967
+   },
+   {
+    "theta": [
+     -2.1823982446,
+     -4.1078087647
+    ],
+    "lnp_float": -18.887712751245584,
+    "lnp_mp": -18.88771275236747,
+    "kind": "boundary",
+    "corner": true,
+    "dB": 8.999999999999954,
+    "feasible_neighbours": 35,
+    "max_neighbour_minus_max": -0.0012539701714437967
+   },
+   {
+    "theta": [
+     -3.1309845033,
+     -3.1309809118
+    ],
+    "lnp_float": -18.903011388800916,
+    "lnp_mp": -18.90301138913229,
+    "kind": "boundary",
+    "corner": false,
+    "dB": 8.999999999999988,
+    "feasible_neighbours": 35,
+    "max_neighbour_minus_max": -0.0031610852572967474
+   }
+  ],
+  "axis_point": {
+   "theta": [
+    -3.130982707543919,
+    -3.130982707543919
+   ],
+   "lnp_float": -18.903011388801136,
+   "lnp_mp": -18.90301138882254
+  }
+ },
+ {
+  "case": [
+   -0.8,
+   3.0,
+   16,
+   0.05,
+   null
+  ],
+  "n_max": 3,
+  "maxima": [
+   {
+    "theta": [
+     -0.989706954,
+     -1.8924612471
+    ],
+    "lnp_float": -6.823799653057478,
+    "lnp_mp": -6.823799653060819,
+    "kind": "interior",
+    "corner": false,
+    "dB": 35.63733101653395,
+    "feasible_neighbours": 72,
+    "max_neighbour_minus_max": -0.0001086054123931035
+   },
+   {
+    "theta": [
+     -1.8924612471,
+     -0.989706954
+    ],
+    "lnp_float": -6.823799653061595,
+    "lnp_mp": -6.823799653060819,
+    "kind": "interior",
+    "corner": false,
+    "dB": 35.637331016510984,
+    "feasible_neighbours": 72,
+    "max_neighbour_minus_max": -0.0001086054123931035
+   },
+   {
+    "theta": [
+     -1.4358717036,
+     -1.4358717036
+    ],
+    "lnp_float": -6.826839253135428,
+    "lnp_mp": -6.8268392531361055,
+    "kind": "interior",
+    "corner": false,
+    "dB": 35.741188599474576,
+    "feasible_neighbours": 72,
+    "max_neighbour_minus_max": -1.1350667072917986e-08
+   }
+  ],
+  "axis_point": {
+   "theta": [
+    -1.4358717035185857,
+    -1.4358717035185857
+   ],
+   "lnp_float": -6.826839253136102,
+   "lnp_mp": -6.82683925313611
+  }
+ }
+]

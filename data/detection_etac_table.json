@@ -1,0 +1,290 @@
+{
+ "rows": [
+  {
+   "s": -0.8,
+   "nu": 3.0,
+   "n": 2,
+   "gain_eta0.5": 1.5987211554602254e-14,
+   "gain_eta0.8": 2.2648549702353193e-14,
+   "gain_dB_eta0.5": 7,
+   "gain_dB_eta0.8": 8,
+   "multi_eta0.5": false,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 3.0,
+   "n": 8,
+   "gain_eta0.5": 0.12974210190176505,
+   "gain_eta0.8": 1.2079226507921703e-13,
+   "gain_dB_eta0.5": 11,
+   "gain_dB_eta0.8": 8,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 3.0,
+   "n": 16,
+   "gain_eta0.5": 0.18340992246477694,
+   "gain_eta0.8": 1.1723955140041653e-13,
+   "gain_dB_eta0.5": 12,
+   "gain_dB_eta0.8": 12,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 3.0,
+   "n": 24,
+   "gain_eta0.5": 0.1584318794399442,
+   "gain_eta0.8": 3.3217872896784684e-13,
+   "gain_dB_eta0.5": 13,
+   "gain_dB_eta0.8": 19,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 8.0,
+   "n": 2,
+   "gain_eta0.5": 0.013467731716537257,
+   "gain_eta0.8": 2.6645352591003757e-15,
+   "gain_dB_eta0.5": 9,
+   "gain_dB_eta0.8": 29,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 8.0,
+   "n": 8,
+   "gain_eta0.5": 0.4124296584732108,
+   "gain_eta0.8": 4.263256414560601e-14,
+   "gain_dB_eta0.5": 10,
+   "gain_dB_eta0.8": 7,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 8.0,
+   "n": 16,
+   "gain_eta0.5": 0.9858820211737902,
+   "gain_eta0.8": 0.03180454810701416,
+   "gain_dB_eta0.5": 11,
+   "gain_dB_eta0.8": 12,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.8,
+   "nu": 8.0,
+   "n": 24,
+   "gain_eta0.5": 1.542218744979822,
+   "gain_eta0.8": 0.07443502642832756,
+   "gain_dB_eta0.5": 10,
+   "gain_dB_eta0.8": 13,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.8,
+   "nu": 16.0,
+   "n": 2,
+   "gain_eta0.5": 0.019631860499788267,
+   "gain_eta0.8": 2.4868995751603507e-14,
+   "gain_dB_eta0.5": 9,
+   "gain_dB_eta0.8": 4,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.8,
+   "nu": 16.0,
+   "n": 8,
+   "gain_eta0.5": 0.32253343438266513,
+   "gain_eta0.8": 0.03359969836993204,
+   "gain_dB_eta0.5": 10,
+   "gain_dB_eta0.8": 11,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.8,
+   "nu": 16.0,
+   "n": 16,
+   "gain_eta0.5": 0.8318890203897962,
+   "gain_eta0.8": 0.17098606538977368,
+   "gain_dB_eta0.5": 10,
+   "gain_dB_eta0.8": 11,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.8,
+   "nu": 16.0,
+   "n": 24,
+   "gain_eta0.5": 1.478224739662136,
+   "gain_eta0.8": 0.29837452636415707,
+   "gain_dB_eta0.5": 10,
+   "gain_dB_eta0.8": 12,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.5,
+   "nu": 16.0,
+   "n": 2,
+   "gain_eta0.5": 1.5987211554602254e-14,
+   "gain_eta0.8": 2.220446049250313e-15,
+   "gain_dB_eta0.5": 9,
+   "gain_dB_eta0.8": 10,
+   "multi_eta0.5": false,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.5,
+   "nu": 16.0,
+   "n": 8,
+   "gain_eta0.5": 0.24315751393976348,
+   "gain_eta0.8": 5.861977570020827e-14,
+   "gain_dB_eta0.5": 13,
+   "gain_dB_eta0.8": 9,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.5,
+   "nu": 16.0,
+   "n": 16,
+   "gain_eta0.5": 0.47223737045487835,
+   "gain_eta0.8": 1.4033219031261979e-13,
+   "gain_dB_eta0.5": 14,
+   "gain_dB_eta0.8": 11,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.5,
+   "nu": 16.0,
+   "n": 24,
+   "gain_eta0.5": 0.5326180500721225,
+   "gain_eta0.8": 2.540190280342358e-13,
+   "gain_dB_eta0.5": 15,
+   "gain_dB_eta0.8": 14,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.5,
+   "nu": 32.0,
+   "n": 2,
+   "gain_eta0.5": 2.7977620220553945e-14,
+   "gain_eta0.8": 2.398081733190338e-14,
+   "gain_dB_eta0.5": 9,
+   "gain_dB_eta0.8": 4,
+   "multi_eta0.5": false,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.5,
+   "nu": 32.0,
+   "n": 8,
+   "gain_eta0.5": 0.206165082905307,
+   "gain_eta0.8": 1.234568003383174e-13,
+   "gain_dB_eta0.5": 12,
+   "gain_dB_eta0.8": 9,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.5,
+   "nu": 32.0,
+   "n": 16,
+   "gain_eta0.5": 0.5027381439945471,
+   "gain_eta0.8": 0.06054390792662967,
+   "gain_dB_eta0.5": 14,
+   "gain_dB_eta0.8": 13,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.5,
+   "nu": 32.0,
+   "n": 24,
+   "gain_eta0.5": 0.7619555060381014,
+   "gain_eta0.8": 0.13444355377044626,
+   "gain_dB_eta0.5": 14,
+   "gain_dB_eta0.8": 14,
+   "multi_eta0.5": true,
+   "multi_eta0.8": true
+  },
+  {
+   "s": -0.3,
+   "nu": 32.0,
+   "n": 2,
+   "gain_eta0.5": 1.554312234475219e-14,
+   "gain_eta0.8": 2.220446049250313e-15,
+   "gain_dB_eta0.5": 9,
+   "gain_dB_eta0.8": 9,
+   "multi_eta0.5": false,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.3,
+   "nu": 32.0,
+   "n": 8,
+   "gain_eta0.5": 0.0875029737027373,
+   "gain_eta0.8": 7.37188088351104e-14,
+   "gain_dB_eta0.5": 14,
+   "gain_dB_eta0.8": 9,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.3,
+   "nu": 32.0,
+   "n": 16,
+   "gain_eta0.5": 0.23972864453851006,
+   "gain_eta0.8": 2.078337502098293e-13,
+   "gain_dB_eta0.5": 16,
+   "gain_dB_eta0.8": 13,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  },
+  {
+   "s": -0.3,
+   "nu": 32.0,
+   "n": 24,
+   "gain_eta0.5": 0.2948576453438352,
+   "gain_eta0.8": 2.5224267119483557e-13,
+   "gain_dB_eta0.5": 17,
+   "gain_dB_eta0.8": 9,
+   "multi_eta0.5": true,
+   "multi_eta0.8": false
+  }
+ ],
+ "largest_gain_eta0p8": {
+  "s": -0.8,
+  "nu": 16.0,
+  "n": 24,
+  "gain_eta0.5": 1.478224739662136,
+  "gain_eta0.8": 0.29837452636415707,
+  "gain_dB_eta0.5": 10,
+  "gain_dB_eta0.8": 12,
+  "multi_eta0.5": true,
+  "multi_eta0.8": true
+ },
+ "largest_gain_eta0p5": {
+  "s": -0.8,
+  "nu": 8.0,
+  "n": 24,
+  "gain_eta0.5": 1.542218744979822,
+  "gain_eta0.8": 0.07443502642832756,
+  "gain_dB_eta0.5": 10,
+  "gain_dB_eta0.8": 13,
+  "multi_eta0.5": true,
+  "multi_eta0.8": true
+ }
+}

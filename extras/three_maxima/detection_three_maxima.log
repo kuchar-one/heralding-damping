@@ -1,0 +1,37 @@
+s=-0.8 nu=16.0 n=24 dB=11 eta=0.9: 3 maxima, lowest/highest = 0.9970, axis highest
+s=-0.8 nu=16.0 n=16 dB=9 eta=0.85: 3 maxima, lowest/highest = 0.9962, axis highest
+s=-0.8 nu=16.0 n=24 dB=9 eta=0.85: 3 maxima, lowest/highest = 0.9848, mirror pair highest
+s=-0.8 nu=8.0 n=16 dB=11 eta=0.8: 3 maxima, lowest/highest = 0.9859, mirror pair highest
+s=-0.8 nu=8.0 n=24 dB=10 eta=0.8: 3 maxima, lowest/highest = 0.9387, axis highest
+s=-0.8 nu=8.0 n=24 dB=11 eta=0.8: 3 maxima, lowest/highest = 0.9772, mirror pair highest
+s=-0.8 nu=16.0 n=16 dB=8 eta=0.8: 3 maxima, lowest/highest = 0.9985, mirror pair highest
+s=-0.8 nu=16.0 n=24 dB=8 eta=0.8: 3 maxima, lowest/highest = 0.9824, mirror pair highest
+s=-0.5 nu=32.0 n=24 dB=11 eta=0.8: 3 maxima, lowest/highest = 0.9786, mirror pair highest
+s=-0.8 nu=8.0 n=16 dB=9 eta=0.75: 3 maxima, lowest/highest = 0.9878, axis highest
+s=-0.8 nu=8.0 n=24 dB=9 eta=0.75: 3 maxima, lowest/highest = 0.9466, axis highest
+s=-0.8 nu=8.0 n=24 dB=10 eta=0.75: 3 maxima, lowest/highest = 0.9113, mirror pair highest
+s=-0.8 nu=16.0 n=24 dB=7 eta=0.75: 3 maxima, lowest/highest = 0.9070, axis highest
+s=-0.8 nu=16.0 n=24 dB=8 eta=0.75: 3 maxima, lowest/highest = 0.8472, mirror pair highest
+s=-0.5 nu=32.0 n=24 dB=10 eta=0.75: 3 maxima, lowest/highest = 0.9781, mirror pair highest
+s=-0.8 nu=8.0 n=16 dB=8 eta=0.7: 3 maxima, lowest/highest = 0.9418, axis highest
+s=-0.8 nu=8.0 n=16 dB=9 eta=0.7: 3 maxima, lowest/highest = 0.8961, mirror pair highest
+s=-0.8 nu=8.0 n=24 dB=8 eta=0.7: 3 maxima, lowest/highest = 0.8669, axis highest
+s=-0.8 nu=8.0 n=24 dB=9 eta=0.7: 3 maxima, lowest/highest = 0.8922, mirror pair highest
+s=-0.8 nu=8.0 n=24 dB=10 eta=0.7: 3 maxima, lowest/highest = 0.7805, mirror pair highest
+s=-0.8 nu=16.0 n=16 dB=7 eta=0.7: 3 maxima, lowest/highest = 0.9779, mirror pair highest
+s=-0.8 nu=16.0 n=24 dB=7 eta=0.7: 3 maxima, lowest/highest = 0.9454, mirror pair highest
+s=-0.5 nu=16.0 n=16 dB=12 eta=0.7: 3 maxima, lowest/highest = 0.9929, axis highest
+s=-0.5 nu=16.0 n=16 dB=13 eta=0.7: 3 maxima, lowest/highest = 0.9689, mirror pair highest
+s=-0.5 nu=16.0 n=16 dB=14 eta=0.7: 3 maxima, lowest/highest = 0.9574, mirror pair highest
+s=-0.5 nu=16.0 n=24 dB=12 eta=0.7: 3 maxima, lowest/highest = 0.9103, axis highest
+s=-0.5 nu=16.0 n=24 dB=13 eta=0.7: 3 maxima, lowest/highest = 0.9816, axis highest
+s=-0.5 nu=16.0 n=24 dB=14 eta=0.7: 3 maxima, lowest/highest = 0.9803, mirror pair highest
+s=-0.5 nu=16.0 n=24 dB=15 eta=0.7: 3 maxima, lowest/highest = 0.9698, mirror pair highest
+s=-0.5 nu=16.0 n=24 dB=16 eta=0.7: 3 maxima, lowest/highest = 0.9805, mirror pair highest
+s=-0.5 nu=16.0 n=24 dB=17 eta=0.7: 3 maxima, lowest/highest = 0.9915, axis highest
+s=-0.5 nu=32.0 n=16 dB=9 eta=0.7: 3 maxima, lowest/highest = 0.9831, axis highest
+s=-0.5 nu=32.0 n=24 dB=9 eta=0.7: 3 maxima, lowest/highest = 0.9519, axis highest
+s=-0.5 nu=32.0 n=24 dB=10 eta=0.7: 3 maxima, lowest/highest = 0.8993, mirror pair highest
+grid efficiencies with three maxima: {'0.02': 358, '0.05': 286, '0.1': 213, '0.15': 168, '0.2': 137, '0.25': 116, '0.3': 107, '0.35': 87, '0.4': 75, '0.45': 68, '0.5': 61, '0.55': 50, '0.6': 38, '0.65': 28, '0.7': 19, '0.75': 6, '0.8': 6, '0.85': 2, '0.9': 1}
+largest grid efficiency with three maxima: 0.9
+largest relative deficit of the lowest maximum at efficiencies >= 0.8: 0.0613

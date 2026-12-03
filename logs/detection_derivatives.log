@@ -1,0 +1,5 @@
+60 random sources, m = 2 and 3, eta in [0.1, 1], mean dark counts in [0, 0.5]; largest relative deviations
+distance to boundary   ln p_S vs herald_statistics   gradient vs differences   Hessian vs differences
+                   8                       2.2e-16                   8.8e-12                  2.5e-12
+                   1                       8.1e-16                   6.0e-12                  7.3e-12
+               0.001                       2.0e-13                   4.7e-08                  2.4e-07

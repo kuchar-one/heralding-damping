@@ -1,0 +1,12 @@
+__pycache__/
+*_preview.png
+*.pyc
+figures/schematic.aux
+figures/schematic.log
+.DS_Store
+*.jsonl
+reproduce.log
+*.egg-info/
+.pytest_cache/
+build/
+dist/

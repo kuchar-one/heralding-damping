@@ -1,0 +1,30 @@
+m=2 pattern x100:
+   factor 2: median steps 22, max 29, converged 20/20, time/instance 15.4 ms
+   factor 4: median steps 16, max 22, converged 20/20, time/instance 6.1 ms
+   factor 8: median steps 14, max 20, converged 20/20, time/instance 4.7 ms
+   factor 16: median steps 16, max 23, converged 20/20, time/instance 4.5 ms
+m=2 pattern x1000:
+   factor 2: median steps 30, max 39, converged 20/20, time/instance 15.6 ms
+   factor 4: median steps 20, max 28, converged 20/20, time/instance 10.9 ms
+   factor 8: median steps 18, max 25, converged 20/20, time/instance 5.6 ms
+   factor 16: median steps 17, max 24, converged 20/20, time/instance 5.6 ms
+m=2 pattern x10000:
+   factor 2: median steps 35, max 45, converged 20/20, time/instance 19.9 ms
+   factor 4: median steps 24, max 35, converged 20/20, time/instance 11.5 ms
+   factor 8: median steps 21, max 30, converged 20/20, time/instance 8.5 ms
+   factor 16: median steps 20, max 29, converged 20/20, time/instance 5.6 ms
+m=8 pattern x100:
+   factor 2: median steps 28, max 36, converged 20/20, time/instance 9.7 ms
+   factor 4: median steps 21, max 27, converged 20/20, time/instance 9.6 ms
+   factor 8: median steps 20, max 26, converged 20/20, time/instance 9.1 ms
+   factor 16: median steps 22, max 28, converged 20/20, time/instance 10.2 ms
+m=8 pattern x1000:
+   factor 2: median steps 36, max 47, converged 20/20, time/instance 19.9 ms
+   factor 4: median steps 26, max 32, converged 20/20, time/instance 15.0 ms
+   factor 8: median steps 25, max 36, converged 20/20, time/instance 11.9 ms
+   factor 16: median steps 27, max 34, converged 20/20, time/instance 12.9 ms
+m=8 pattern x10000:
+   factor 2: median steps 43, max 57, converged 20/20, time/instance 25.7 ms
+   factor 4: median steps 32, max 39, converged 20/20, time/instance 17.6 ms
+   factor 8: median steps 30, max 43, converged 20/20, time/instance 11.1 ms
+   factor 16: median steps 30, max 41, converged 20/20, time/instance 8.9 ms

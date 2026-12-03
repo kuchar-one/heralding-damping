@@ -1,0 +1,42 @@
+complex 2 0 tau 1.0 decrement 2.7e-20 gap 9.1644e-01 fine bound 1.6142e+00 (m+1)/tau 3.0e+00 ok
+complex 2 0 tau 10.0 decrement 1.2e-22 gap 9.8759e-02 fine bound 1.7669e-01 (m+1)/tau 3.0e-01 ok
+complex 2 0 tau 100.0 decrement 1.9e-20 gap 9.9867e-03 fine bound 1.7852e-02 (m+1)/tau 3.0e-02 ok
+complex 2 0 tau 1000.0 decrement 1.1e-13 gap 9.9987e-04 fine bound 1.7871e-03 (m+1)/tau 3.0e-03 ok
+complex 2 0 tau 10000.0 decrement 2.3e-16 gap 9.9999e-05 fine bound 1.7873e-04 (m+1)/tau 3.0e-04 ok
+complex 2 0 sigma_1 - sigma_2 at the optimum 3.9e-01 ; tau * gap for tau = 1 ... 1e4: 0.916 0.988 0.999 1.000 1.000
+complex 2 1 sigma_1 - sigma_2 at the optimum 6.9e-02 ; tau * gap for tau = 1 ... 1e4: 1.284 1.083 1.011 1.001 1.000
+complex 2 2 sigma_1 - sigma_2 at the optimum 2.1e-01 ; tau * gap for tau = 1 ... 1e4: 1.020 1.006 1.001 1.000 1.000
+complex 2 3 sigma_1 - sigma_2 at the optimum 2.8e-02 ; tau * gap for tau = 1 ... 1e4: 1.424 1.237 1.032 1.003 1.000
+complex 5 0 tau 1.0 decrement 5.8e-19 gap 1.1222e+00 fine bound 1.9530e+00 (m+1)/tau 6.0e+00 ok
+complex 5 0 tau 10.0 decrement 4.5e-15 gap 1.0298e-01 fine bound 2.1602e-01 (m+1)/tau 6.0e-01 ok
+complex 5 0 tau 100.0 decrement 1.7e-15 gap 1.0034e-02 fine bound 2.1850e-02 (m+1)/tau 6.0e-02 ok
+complex 5 0 tau 1000.0 decrement 1.9e-15 gap 1.0003e-03 fine bound 2.1875e-03 (m+1)/tau 6.0e-03 ok
+complex 5 0 tau 10000.0 decrement 1.4e-16 gap 1.0000e-04 fine bound 2.1878e-04 (m+1)/tau 6.0e-04 ok
+complex 5 0 sigma_1 - sigma_2 at the optimum 1.5e-01 ; tau * gap for tau = 1 ... 1e4: 1.122 1.030 1.003 1.000 1.000
+complex 5 1 sigma_1 - sigma_2 at the optimum 1.0e-01 ; tau * gap for tau = 1 ... 1e4: 1.123 1.015 1.002 1.000 1.000
+complex 5 2 sigma_1 - sigma_2 at the optimum 1.9e-01 ; tau * gap for tau = 1 ... 1e4: 1.041 1.005 1.000 1.000 1.000
+complex 5 3 sigma_1 - sigma_2 at the optimum 4.3e-02 ; tau * gap for tau = 1 ... 1e4: 1.378 1.134 1.019 1.002 1.000
+real 3 0 tau 1.0 decrement 6.6e-25 gap 1.1963e+00 fine bound 1.9045e+00 (m+1)/tau 4.0e+00 ok
+real 3 0 tau 10.0 decrement 1.6e-15 gap 1.1290e-01 fine bound 2.1221e-01 (m+1)/tau 4.0e-01 ok
+real 3 0 tau 100.0 decrement 1.4e-21 gap 1.0249e-02 fine bound 2.1625e-02 (m+1)/tau 4.0e-02 ok
+real 3 0 tau 1000.0 decrement 3.7e-14 gap 1.0028e-03 fine bound 2.1678e-03 (m+1)/tau 4.0e-03 ok
+real 3 0 tau 10000.0 decrement 2.1e-16 gap 1.0003e-04 fine bound 2.1683e-04 (m+1)/tau 4.0e-04 ok
+real 3 0 sigma_1 - sigma_2 at the optimum 8.7e-02 ; tau * gap for tau = 1 ... 1e4: 1.196 1.129 1.025 1.003 1.000
+real 3 1 sigma_1 - sigma_2 at the optimum 4.4e-02 ; tau * gap for tau = 1 ... 1e4: 1.340 1.109 1.015 1.002 1.000
+real 3 2 sigma_1 - sigma_2 at the optimum 3.7e-12 ; tau * gap for tau = 1 ... 1e4: 1.545 1.806 1.957 1.995 1.999
+real 3 3 sigma_1 - sigma_2 at the optimum 6.1e-14 ; tau * gap for tau = 1 ... 1e4: 1.853 1.982 1.998 2.000 2.000
+real 8 0 tau 1.0 decrement 2.4e-26 gap 1.0955e+00 fine bound 2.3473e+00 (m+1)/tau 9.0e+00 ok
+real 8 0 tau 10.0 decrement 1.3e-20 gap 1.0136e-01 fine bound 2.4138e-01 (m+1)/tau 9.0e-01 ok
+real 8 0 tau 100.0 decrement 6.6e-16 gap 1.0014e-02 fine bound 2.4213e-02 (m+1)/tau 9.0e-02 ok
+real 8 0 tau 1000.0 decrement 1.2e-16 gap 1.0001e-03 fine bound 2.4221e-03 (m+1)/tau 9.0e-03 ok
+real 8 0 tau 10000.0 decrement 1.0e-16 gap 1.0000e-04 fine bound 2.4221e-04 (m+1)/tau 9.0e-04 ok
+real 8 0 sigma_1 - sigma_2 at the optimum 1.1e-01 ; tau * gap for tau = 1 ... 1e4: 1.095 1.014 1.001 1.000 1.000
+real 8 1 sigma_1 - sigma_2 at the optimum 1.5e-13 ; tau * gap for tau = 1 ... 1e4: 1.924 1.980 1.998 2.000 2.000
+real 8 2 sigma_1 - sigma_2 at the optimum 1.5e-02 ; tau * gap for tau = 1 ... 1e4: 1.428 1.240 1.068 1.009 1.001
+real 8 3 sigma_1 - sigma_2 at the optimum 6.3e-13 ; tau * gap for tau = 1 ... 1e4: 1.752 1.882 1.980 1.998 2.000
+violations 0 of 80 ; max gap / fine bound 0.9570099302920846
+tau 1: tau * gap between 0.916 and 1.924 over 16 instances
+tau 10: tau * gap between 0.988 and 1.982 over 16 instances
+tau 100: tau * gap between 0.999 and 1.998 over 16 instances
+tau 1000: tau * gap between 1.000 and 2.000 over 16 instances
+tau 10000: tau * gap between 1.000 and 2.000 over 16 instances

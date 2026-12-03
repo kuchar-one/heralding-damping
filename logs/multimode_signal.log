@@ -1,0 +1,3 @@
+200 random sources with two signal and two heralding modes, 6 starting points each: 0 sources with starts that failed or ended more than 1e-6 apart; smallest covariance eigenvalue at the optima 0.8835
+Bell example optimum X = [0.42264973 0.42264973] iterations 5 means [1. 1.]
+signal-signal block removed for 200 random sources with two signal and two heralding modes: largest relative difference of the heralding-mode moments at 824 admissible damping points 1.3e-13; admissibility the same at all 1000 test points: True

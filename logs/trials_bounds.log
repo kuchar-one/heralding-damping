@@ -1,0 +1,15 @@
+checked 15120 exact bounded optima; violations of (i), (ii), (iii): [0, 0, 0]; smallest margins ln(bound) - ln p_S^max: 0.117, 0.117, 1.386
+Fock state at 10 dB, n = 120: target bound / exact = 3.0250, 1/(1-mu^2) = 3.0250
+rates / ln(1/mu) at 6 dB (fits a0 + a1 N + a2 ln N): m1_s0.0 exact 2.00-2.00 target 2.00-2.00, m1_s1.0 exact 1.56-1.56 target 1.56-1.56, m2 exact 1.46-1.97 target 1.45-1.98, m3 exact 1.63-1.84 target 1.62-1.84
+rates / ln(1/mu) at 8 dB (fits a0 + a1 N + a2 ln N): m1_s0.0 exact 2.00-2.00 target 2.00-2.00, m1_s1.0 exact 1.54-1.54 target 1.54-1.54, m2 exact 1.43-1.97 target 1.41-1.97, m3 exact 1.60-1.82 target 1.60-1.82
+rates / ln(1/mu) at 10 dB (fits a0 + a1 N + a2 ln N): m1_s0.0 exact 2.00-2.00 target 2.00-2.00, m1_s1.0 exact 1.53-1.53 target 1.52-1.52, m2 exact 1.41-1.97 target 1.41-1.95, m3 exact 1.59-1.82 target 1.57-1.79
+rates / ln(1/mu) at 12 dB (fits a0 + a1 N + a2 ln N): m1_s0.0 exact 2.00-2.00 target 2.00-2.00, m1_s1.0 exact 1.52-1.52 target 1.51-1.51, m2 exact 1.40-1.97 target 1.38-1.99, m3 exact 1.58-1.85 target 1.59-1.79
+random m = 2, 3 at 6-12 dB: exact rates 1.40 to 1.97, target-aware bound 1.38 to 1.99 (in units of ln(1/mu))
+random m = 2, 3 at 6-12 dB, per configuration and bound: |rate of the target-aware bound - rate of the exact optima| at most 0.070, median 0.006 (units of ln(1/mu))
+n_j = 1, m = N: bound (i) informative up to 7.66 dB, bound (ii) up to 9.96 dB, bound (iii) up to 4.69 dB
+  7.0 dB, N = m = 2000: ln (i) = -14.5, ln (ii) = -301.7
+  8.5 dB, N = m = 2000: ln (i) = -0.0, ln (ii) = -66.5
+  9.5 dB, N = m = 2000: ln (i) = 0.0, ln (ii) = -7.9
+  10.5 dB, N = m = 2000: ln (i) = 0.0, ln (ii) = -0.0
+  10 dB, N = m = 10 and 50: bound (i) = 0.897 and 0.994; mean photon number of m + 1 modes at the bound = 2.025 (m + 1)
+bound (iii) below one from N = {'10': {1: 7, 2: 11, 3: 14, 8: 32, 12: 45}, '15': {2: 31}}

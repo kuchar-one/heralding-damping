@@ -1,0 +1,10 @@
+support on the box 0..4: W_k > 0 exactly for k3 <= k2 <= k1 + k3, heralding |k1 - k2 + k3>: yes
+pattern (3,2,1): converged = True after 7 steps, theta* = [-0.693147 -0.385262 -1.238078], p_S^max = 1.388889e-02, residual 8.9e-16, smallest eigenvalue of Sigma 0.220
+pattern (3,2,2): supremum 1/64 = 0.015625; leaving modes 2 and 3 out gives 27/256 = 0.105469
+  theta_3 - theta_2 =  0: max p_S = 0.0037785256, gap to the supremum 1.18e-02, |A_12| = 3.60e-01, |A_23| = 0.6654
+  theta_3 - theta_2 =  2: max p_S = 0.0077675087, gap to the supremum 7.86e-03, |A_12| = 2.50e-01, |A_23| = 0.7287
+  theta_3 - theta_2 =  4: max p_S = 0.0114501348, gap to the supremum 4.17e-03, |A_12| = 1.64e-01, |A_23| = 0.7719
+  theta_3 - theta_2 =  8: max p_S = 0.0148765035, gap to the supremum 7.48e-04, |A_12| = 6.42e-02, |A_23| = 0.8084
+  theta_3 - theta_2 = 16: max p_S = 0.0156104978, gap to the supremum 1.45e-05, |A_12| = 8.80e-03, |A_23| = 0.8163
+  theta_3 - theta_2 = 32: max p_S = 0.0156249951, gap to the supremum 4.87e-09, |A_12| = 1.61e-04, |A_23| = 0.8165
+Newton's method from the diagonal start, 100 steps: converged = True, theta_1 = -0.29, theta_2 + theta_3 = -0.93, theta_3 - theta_2 > 50: True (drift along -ell), p_S = 0.0156250000, |A_12| = 6.4e-08

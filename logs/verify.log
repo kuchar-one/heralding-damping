@@ -1,0 +1,57 @@
+[formulas] ln<G~|G~>, p_S and the heralded state against Fock-space construction
+  max |ln<G~|G~> closed form - Fock|          = 1.1e-16
+  max |Delta ln p_S closed form - Fock|       = 4.4e-16
+  min fidelity of the heralded state along the damping orbit = 1.000000000000
+
+[moments] <n_j> and Cov(n_j, n_k), displaced and undisplaced, against Fock space
+  max |mean error| = 8.9e-16    max |covariance error| = 2.7e-15
+
+[derivatives] grad = n - <n>, hess = -Sigma (with and without displacement) vs finite differences
+  max |grad error| = 7.9e-10    max |hess error| = 1.9e-06
+
+[support] <N, m|G~_B> = (N!/prod m_j!)^(1/2) with N = sum m_j, eq2_matrix sources
+  max error = 8.9e-16
+
+[concavity] Hessian of ln p_S (finite differences) at 1500 random feasible points
+  points 1500, largest relative Hessian eigenvalue -1.0e-04, violations 0
+
+[convexity] midpoints of Omega and Omega_mu in theta; Omega_mu(A0) = Omega(A0/mu)
+  Omega: 4500 midpoints, 0 outside;  Omega_mu: 1931 midpoints, 0 outside;  scaling identity mismatches 0
+
+[barrier] ln det(mu^2 I - A A^dag): Hessian in theta = -2 Sigma of A0/mu, negative definite
+  max relative Hessian error 2.1e-06, largest eigenvalue -4.3e-04
+
+[closedform] m = 1:  (n+1)(1-s0^2) y^2 - (2n+1) y + n = 0,  y = X lambda^2
+  n= 1 s0=0.00: y closed form 0.500000000000, Newton 0.500000000000
+  n= 3 s0=0.00: y closed form 0.750000000000, Newton 0.750000000000
+  n= 5 s0=0.40: y closed form 0.645392756860, Newton 0.645392756860
+  n= 8 s0=1.70: y closed form 0.348832525528, Newton 0.348832525528
+  n=12 s0=0.90: y closed form 0.505218253818, Newton 0.505218253818
+  n=20 s0=2.50: y closed form 0.278795406094, Newton 0.278795406094
+  n=50 s0=0.25: y closed form 0.791962796999, Newton 0.791962796999
+
+[jacobi] trace form of Q_j of Fiurasek, Quantum Sci. Technol. 11, 035074 (2026) equals 2 det J (n_j - <n_j>); d ln p_S/d theta_j = Q_j/(2 det J)
+  max |trace - 2<n_j>| = 3.6e-15    max |Q_j/(2 det J) - (n_j - <n_j>)| = 1.2e-10
+
+[boost] p_S(theta*)/p_S(0) = exp(KL(p_theta* || p_0)), physical reference generator, Fock space
+  n=(1, 1): ratio 7.06104074e+00, exp(KL) 7.06104074e+00, rel. difference 2.9e-12  (probability outside the Fock grid 2e-14)
+  n=(1, 2): ratio 2.49638331e+01, exp(KL) 2.49637540e+01, rel. difference 3.2e-06  (probability outside the Fock grid 2e-08)
+  n=(2, 2): ratio 1.43150299e+02, exp(KL) 1.43150281e+02, rel. difference 1.2e-07  (probability outside the Fock grid 7e-10)
+
+[capped] instance of Fig. 3, n = (3, 2), sigma_max capped at 90% of its unconstrained optimum
+  unconstrained sigma_max 0.9417; capped at 0.8475: means [1.032  0.7827], xi [5.6075 5.6075], singular values [0.8475 0.6589 0.1485], 53 Newton steps in 10 barrier stages
+  barrier vs SLSQP: |theta difference| 3.2e-08, ln p_S difference -9.9e-10
+  d ln sigma_max / d theta_j = |U_j1|^2: max error 4.0e-10
+  pattern (1, 8): capped optimum singular values [0.847542 0.847542 0.111971]
+  pattern (8, 1): capped optimum singular values [0.847542 0.621492 0.053023]
+  pattern (6, 6): capped optimum singular values [0.847542 0.720684 0.147561]
+
+[existence] n = (3, 0): p_S increases monotonically as theta_2 -> -infinity
+  d ln p_S / d theta_2 < 0 along the line: True;  ln p_S increases: True
+
+[corank2] points where I - B K B^dag K has corank 2 (complex X) solve Q_j = 0 for every pattern
+  corank-2 points found from 200 starts (with repetitions): 32; max |Q_j| there = 1.8e-11
+
+[multistart] 100 random eq2_matrix instances x 10 random starts
+  instances with a non-converged start: 0;  largest spread of theta* over starts: 3.1e-15
+

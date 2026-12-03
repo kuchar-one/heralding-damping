@@ -1,0 +1,12 @@
+largest squeezing at a stored maximum:
+  detection_symmetric_p0of2.jsonl: 34.82 dB (-0.3|0.5|4|0.02|None)
+  detection_symmetric_p1of2.jsonl: 37.85 dB (-0.3|0.5|8|0.02|None)
+  detection_targeted.jsonl: 33.71 dB (-0.3|32.0|8|pat8-16|0.05|None)
+  detection_random_dark_m2_s12.jsonl: 18.29 dB (183|1.0|0.001|23)
+  detection_random_loss_m2_s11.jsonl: 28.67 dB (132|0.1|0.0|None)
+  detection_qst_dark.jsonl: 19.13 dB (23|0.5|0.001|24)
+  detection_qst_loss.jsonl: 29.69 dB (23|0.05|0.0|30)
+  detection_m3_qst.jsonl: 27.86 dB (a|3|0.1|None)
+  detection_m3_random.jsonl: 22.73 dB (35|0.3|None)
+  detection_etac.jsonl: 35.74 dB (-0.8|3.0|16|None)
+Fig. S3 sources without a bound, all 21 grid efficiencies (504 cases): largest squeezing at a maximum 41.51 dB (-0.8|3.0|24|0.02)

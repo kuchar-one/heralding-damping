@@ -1,0 +1,6 @@
+maximum of p_S: theta* = (-2.2051, -0.6731), ln p_S = -3.581893, sigma_max = 0.885021 (12.15 dB); mu = 0.9639 (17.36 dB)
+local maximum on the boundary: theta = (-2.3974, -0.4941), theta_1 - theta_2 = -1.9033, ln p_S = -3.911231, relative -0.0548, singular values [0.9639   0.895818 0.213692]
+local maximum on the boundary: theta = (-1.9036, -0.6619), theta_1 - theta_2 = -1.2417, ln p_S = -3.856463, relative +0.0000, singular values [0.9639   0.873986 0.303439]
+corner (local minimum on the boundary): theta = (-2.0894, -0.5014), theta_1 - theta_2 = -1.5880, relative ln p_S -0.2951, sigma_1 - sigma_2 = 4.0e-13
+ratio of the two maxima: 1.0563
+written extras/equality_figure/equality.pdf

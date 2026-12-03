@@ -1,0 +1,53 @@
+T1  mean photon numbers and covariance of the heralding modes vs Fock space, and tilting, S=2, m=2
+   trial 0 disp=False smax=0.30: |<n> - formula| = 9.3e-13, |Cov - Sigma| = 1.4e-11, |ln Z - Phi| = 1.0e-13, tilting: spread of ln(p'/p) - k.dtheta over patterns 7.2e-16
+   trial 1 disp=True smax=0.28: |<n> - formula| = 1.3e-09, |Cov - Sigma| = 2.0e-08, |ln Z - Phi| = 8.9e-11, tilting: spread of ln(p'/p) - k.dtheta over patterns 8.3e-16
+   trial 2 disp=False smax=0.33: |<n> - formula| = 4.3e-13, |Cov - Sigma| = 6.3e-12, |ln Z - Phi| = 3.1e-14, tilting: spread of ln(p'/p) - k.dtheta over patterns 4.4e-16
+   trial 3 disp=True smax=0.27: |<n> - formula| = 1.0e-09, |Cov - Sigma| = 1.4e-08, |ln Z - Phi| = 9.9e-11, tilting: spread of ln(p'/p) - k.dtheta over patterns 2.7e-15
+T2  Sigma > 0 under connectivity, S=2: smallest eigenvalue of Sigma at random admissible theta
+   each herald coupled to one signal mode (0-2, 1-3): min over samples of lambda_min/lambda_max = 3.1e-04
+   chain 0-2-3-4, signal 1 coupled to 4: min over samples of lambda_min/lambda_max = 2.6e-04
+   heralds 2,3 coupled only to signal 1: min over samples of lambda_min/lambda_max = 3.6e-04
+   pure set 3-4 with single-mode squeezing (0-2, 1-2, 3-4): min over samples of lambda_min/lambda_max = 6.7e-08
+   pure set 3-4 without single-mode squeezing (TMSV): min over samples of lambda_min/lambda_max = -9.4e-15
+T3a W_k > 0 for directly coupled sources (each herald coupled to some signal mode), S=2, m=2, k <= (4,4)
+   trial 0: min W_k over k <= (4,4) = 2.00e-04
+   trial 1: min W_k over k <= (4,4) = 2.83e-06
+   trial 2: min W_k over k <= (4,4) = 4.71e-03
+T3b uniqueness: Newton from 30 random admissible starts, S in {2,3}, m in {2,3,5}, random complex B, n_j in 1..5
+   S=2 m=2: converged 300/300, largest spread of the end points 2.9e-07
+   S=2 m=3: converged 300/300, largest spread of the end points 8.1e-07
+   S=2 m=5: converged 300/300, largest spread of the end points 3.6e-07
+   S=3 m=2: converged 300/300, largest spread of the end points 7.5e-07
+   S=3 m=3: converged 300/300, largest spread of the end points 7.0e-07
+   S=3 m=5: converged 300/300, largest spread of the end points 2.6e-07
+T3c without direct coupling: S=2, chain signal0-2-3, signal1-4 (m=3), pattern (2,2,1) on the face k2=k3
+   converged=True after 30 steps, theta = [-29.48  29.85  -1.62], |A_23| = 8.2e-01, <n> = [2. 2. 1.]
+T4  bound: sigma_max(A) >= sigma_max(B_ss) and -> it as theta -> -inf; ln sigma_max convex along random lines
+   trial 0: sigma_max(B_ss)=0.4078, sigma_max(A) at theta=-5..-40: [0.4316 0.408  0.4078 0.4078], min second difference of ln smax 6.8e-05
+   trial 1: sigma_max(B_ss)=0.5782, sigma_max(A) at theta=-5..-40: [0.5961 0.5784 0.5782 0.5782], min second difference of ln smax 2.3e-05
+   trial 2: sigma_max(B_ss)=0.4383, sigma_max(A) at theta=-5..-40: [0.4939 0.4387 0.4383 0.4383], min second difference of ln smax 1.6e-05
+   trial 3: sigma_max(B_ss)=0.4091, sigma_max(A) at theta=-5..-40: [0.4918 0.4098 0.4091 0.4091], min second difference of ln smax 2.3e-05
+   trial 4: sigma_max(B_ss)=0.2495, sigma_max(A) at theta=-5..-40: [0.296  0.2498 0.2495 0.2495], min second difference of ln smax 1.4e-05
+   smallest heralding weight of the leading singular vector on sigma_max = mu > sigma_max(B_ss): 2.41e-02
+T4b example of Suppl. Sec. S5: B_ss with diagonal entries 0.3 and off-diagonal entry 0.2, one heralding mode with B_{0_1,1} = 1, B_{0_2,1} = -1, B_11 = 0
+   sigma_max(B_ss) = 0.500000000000; for w = (1,1)/sqrt2: |B_ss w - 0.5 w| = 0.0e+00, coupling to the heralding mode w.(B_{0_1,1}, B_{0_2,1}) = 0.0e+00
+   largest |sigma_max(A) - 0.5| over the 1000 values X_1 = 0.0001, 0.0002, ..., 0.1: 2.2e-16
+   above X_1 = 0.1: sigma_max(A) = 0.5000022 at X_1 = 0.100001, sigma_max(A) = 0.5216991 at X_1 = 0.11, sigma_max(A) = 0.6844289 at X_1 = 0.2, sigma_max(A) = 0.9458236 at X_1 = 0.4
+   closed form sigma_max(A) = max(0.5, 0.05 + sqrt(0.0025 + 2 X_1)) on 0 < X_1 < 0.45 (Omega): largest deviation 4.4e-16
+T5a loss, one heralding mode (Theorem 2), S=2: number of local maxima of p_S on a fine grid
+   instances with more than one local maximum: 0/200
+T5b nearly ideal detectors (Prop. 5), S=2, m=2: Hessian of ln p_S at the lossy optimum and along the segment to the ideal optimum
+   trial 0 n=(2, 2) eta=0.9: largest Hessian eigenvalue on the segment -1.71e+00
+   trial 0 n=(2, 2) eta=0.99: largest Hessian eigenvalue on the segment -1.89e+00
+   trial 1 n=(4, 2) eta=0.9: largest Hessian eigenvalue on the segment -2.80e+00
+   trial 1 n=(4, 2) eta=0.99: largest Hessian eigenvalue on the segment -3.03e+00
+   trial 2 n=(1, 1) eta=0.9: largest Hessian eigenvalue on the segment -1.23e+00
+   trial 2 n=(1, 1) eta=0.99: largest Hessian eigenvalue on the segment -1.33e+00
+   trial 3 n=(2, 4) eta=0.9: largest Hessian eigenvalue on the segment -5.20e+00
+   trial 3 n=(2, 4) eta=0.99: largest Hessian eigenvalue on the segment -5.45e+00
+   trial 4 n=(4, 3) eta=0.9: largest Hessian eigenvalue on the segment -1.35e+01
+   trial 4 n=(4, 3) eta=0.99: largest Hessian eigenvalue on the segment -1.39e+01
+T6  scaling of p_S^max for the patterns (n,n), S=2, m=2 (local exponent -dln p/dln n)
+   trial 0: local exponent of the Gaussian estimate [(2pi)^m det Sigma*]^(1/2): [1.633 1.574 1.539 1.52 ], smax at n=128 0.998688
+   trial 1: local exponent of the Gaussian estimate [(2pi)^m det Sigma*]^(1/2): [1.566 1.539 1.521 1.511], smax at n=128 0.999096
+   trial 2: local exponent of the Gaussian estimate [(2pi)^m det Sigma*]^(1/2): [1.543 1.523 1.512 1.506], smax at n=128 0.998792

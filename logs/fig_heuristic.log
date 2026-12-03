@@ -1,0 +1,12 @@
+Fig. S4(a), no bound: relative loss of the heuristic and of the optimum for n, median / largest
+  eta = 0.5: 43 configurations, heuristic 1.0e-04 / 1.1e-02, optimum for n 1.4e-01 / 2.0e-01
+  eta = 0.7: 39 configurations, heuristic 2.0e-04 / 6.8e-03, optimum for n 3.7e-02 / 5.6e-02
+  eta = 0.8: 40 configurations, heuristic 7.9e-05 / 4.4e-03, optimum for n 1.3e-02 / 2.9e-02
+  eta = 0.9: 39 configurations, heuristic 1.7e-05 / 7.5e-04, optimum for n 2.9e-03 / 4.9e-03
+  eta = 0.95: 39 configurations, heuristic 5.5e-06 / 2.0e-04, optimum for n 6.3e-04 / 1.5e-03
+  all: heuristic median 4.4e-05, largest 1.07e-02; optimum for n median 1.37e-02, largest 1.96e-01
+  configurations with several local maxima: 0
+Fig. S4(b): median / largest relative loss over all configurations
+  heuristic: 6 dB 3.6e-05/5.2e-03, 10 dB 3.6e-05/3.3e-03, 15 dB 3.8e-05/6.6e-03, 20 dB 4.0e-05/1.0e-02, none 4.4e-05/1.1e-02
+  optimum for n: 6 dB 2.8e-05/3.2e-03, 10 dB 3.1e-05/8.0e-03, 15 dB 1.9e-04/1.7e-01, 20 dB 1.4e-02/2.0e-01, none 1.4e-02/2.0e-01
+written figures/heuristic.pdf

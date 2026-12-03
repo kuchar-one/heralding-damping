@@ -1,0 +1,9 @@
+theta* = [-1.33692356 -1.15260492]  X* = [0.26265246 0.31581303]  <n> = [1. 1.]
+corner X = [0.1836871  0.75017051]  singular values there: [1.         1.         0.15157631]
+ln p_S^max = -2.630675405759074  p_S^max = 0.0720297964666862
+color scale: ln p_S from -7.381 to -2.631 in 19 bands of 0.25 (lowest value in the window where sigma_max < 0.99: -7.179)
+start between the maximum and the boundary: theta0 = [-1.052 -1.067], sigma_max = 0.961
+start between the maximum and the boundary: theta0 = [-1.225 -0.831], sigma_max = 0.962
+Newton steps (with backtracking) from the same starts: [6, 6, 6, 6, 6, 7, 5, 7, 5, 6]
+sigma_max at theta* = 0.8565309641546441  lambda_min(Sigma) range on the grid: 0.019104935673688213 6157.647424149483
+distance in theta from the maximum to the boundary of Omega: 0.381

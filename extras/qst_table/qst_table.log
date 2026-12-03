@@ -1,0 +1,27 @@
+ 1 (3,3) X* = 0.170392, 0.426983  p_S^max = 5.139525e-03  sigma_max = 0.929894 (14.398 dB)  |dX| = 1.7e-05  |dp_S| = 5.3e-07  converged = True
+ 2 (3,3) X* = 0.170392, 0.426983  p_S^max = 5.139525e-03  sigma_max = 0.929894 (14.398 dB)  |dX| = 1.7e-05  |dp_S| = 5.3e-07  converged = True
+ 3 (3,3) X* = 0.309899, 0.309899  p_S^max = 1.320112e-02  sigma_max = 0.934962 (14.735 dB)  |dX| = 1.1e-06  |dp_S| = 1.2e-07  converged = True
+ 4 (3,3) X* = 0.309899, 0.309899  p_S^max = 1.320112e-02  sigma_max = 0.934962 (14.735 dB)  |dX| = 1.1e-06  |dp_S| = 1.2e-07  converged = True
+ 5 (3,3) X* = 0.426983, 0.170392  p_S^max = 5.139525e-03  sigma_max = 0.929894 (14.398 dB)  |dX| = 1.7e-05  |dp_S| = 5.3e-07  converged = True
+ 6 (3,3) X* = 0.426983, 0.170392  p_S^max = 5.139525e-03  sigma_max = 0.929894 (14.398 dB)  |dX| = 1.7e-05  |dp_S| = 5.3e-07  converged = True
+ 7 (4,2) X* = 0.364585, 0.020218  p_S^max = 8.848612e-05  sigma_max = 0.924371 (14.056 dB)  |dX| = 1.8e-05  |dp_S| = 4.9e-07  converged = True
+ 8 (4,2) X* = 0.364585, 0.020218  p_S^max = 8.848612e-05  sigma_max = 0.924371 (14.056 dB)  |dX| = 1.8e-05  |dp_S| = 4.9e-07  converged = True
+ 9 (4,2) X* = 0.340923, 0.255864  p_S^max = 1.058575e-02  sigma_max = 0.938647 (14.997 dB)  |dX| = 3.6e-05  |dp_S| = 2.5e-07  converged = True
+10 (4,2) X* = 0.340923, 0.255864  p_S^max = 1.058575e-02  sigma_max = 0.938647 (14.997 dB)  |dX| = 3.6e-05  |dp_S| = 2.5e-07  converged = True
+11 (4,2) X* = 0.352946, 0.026204  p_S^max = 1.315312e-04  sigma_max = 0.924765 (14.080 dB)  |dX| = 4.6e-05  |dp_S| = 4.7e-07  converged = True
+12 (4,2) X* = 0.388966, 0.155174  p_S^max = 6.189613e-03  sigma_max = 0.937983 (14.948 dB)  |dX| = 3.4e-05  |dp_S| = 3.9e-07  converged = True
+13 (4,3) X* = 0.502625, 0.143337  p_S^max = 3.767719e-03  sigma_max = 0.943684 (15.380 dB)  |dX| = 3.7e-05  |dp_S| = 7.2e-07  converged = True
+14 (4,3) X* = 0.502625, 0.143337  p_S^max = 3.767719e-03  sigma_max = 0.943684 (15.380 dB)  |dX| = 3.7e-05  |dp_S| = 7.2e-07  converged = True
+15 (4,3) X* = 0.107228, 0.142891  p_S^max = 1.437465e-05  sigma_max = 0.931978 (14.534 dB)  |dX| = 2.8e-05  |dp_S| = 3.7e-07  converged = True
+16 (4,3) X* = 0.338380, 0.280970  p_S^max = 6.458142e-03  sigma_max = 0.933181 (14.614 dB)  |dX| = 3.0e-05  |dp_S| = 1.4e-07  converged = True
+17 (4,3) X* = 0.338380, 0.280970  p_S^max = 6.458142e-03  sigma_max = 0.933181 (14.614 dB)  |dX| = 3.0e-05  |dp_S| = 1.4e-07  converged = True
+18 (4,3) X* = 0.197533, 0.220935  p_S^max = 4.951632e-04  sigma_max = 0.928878 (14.333 dB)  |dX| = 3.5e-05  |dp_S| = 1.6e-07  converged = True
+19 (5,2) X* = 0.444271, 0.019750  p_S^max = 9.907629e-05  sigma_max = 0.940475 (15.132 dB)  |dX| = 5.0e-05  |dp_S| = 7.6e-08  converged = True
+20 (5,2) X* = 0.444271, 0.019750  p_S^max = 9.907629e-05  sigma_max = 0.940475 (15.132 dB)  |dX| = 5.0e-05  |dp_S| = 7.6e-08  converged = True
+21 (5,2) X* = 0.415950, 0.220203  p_S^max = 8.902424e-03  sigma_max = 0.948655 (15.792 dB)  |dX| = 5.0e-05  |dp_S| = 5.8e-07  converged = True
+22 (5,2) X* = 0.415950, 0.220203  p_S^max = 8.902424e-03  sigma_max = 0.948655 (15.792 dB)  |dX| = 5.0e-05  |dp_S| = 5.8e-07  converged = True
+23 (5,2) X* = 0.439972, 0.027391  p_S^max = 1.818296e-04  sigma_max = 0.941176 (15.185 dB)  |dX| = 2.8e-05  |dp_S| = 1.7e-07  converged = True
+24 (5,2) X* = 0.476217, 0.124427  p_S^max = 5.157086e-03  sigma_max = 0.949262 (15.845 dB)  |dX| = 2.7e-05  |dp_S| = 8.6e-08  converged = True
+largest deviation from the printed values: X_j 5.04e-05 (printed to 1e-4), p_S 7.19e-07 (printed to 1e-6)
+largest p_S^max for (3,3): rows with p_S^max = 1.320112e-02, first row 3
+squeezing at the optima: 14.06 to 15.85 dB

@@ -1,0 +1,41 @@
+== 1. One heralding mode
+  s1=0, n=1: X* = 0.5000000000 (n/(n+1) = 0.5000000000), p_S^max = 2.500000e-01 (n^n/(n+1)^(n+1) = 2.500000e-01)
+  s1=1, n=1: X* = 0.3333333333 (n/(2n+1) = 0.3333333333), Sigma* = 3.000000 (n(2n+1) = 3), p_S^max closed form 1.924501e-01, herald statistics 1.924501e-01
+  s1=0, n=5: X* = 0.8333333333 (n/(n+1) = 0.8333333333), p_S^max = 6.697960e-02 (n^n/(n+1)^(n+1) = 6.697960e-02)
+  s1=1, n=5: X* = 0.4545454545 (n/(2n+1) = 0.4545454545), Sigma* = 55.000000 (n(2n+1) = 55), p_S^max closed form 4.607240e-02, herald statistics 4.607240e-02
+  s1=0, n=20: X* = 0.9523809524 (n/(n+1) = 0.9523809524), p_S^max = 1.794712e-02 (n^n/(n+1)^(n+1) = 1.794712e-02)
+  s1=1, n=20: X* = 0.4878048780 (n/(2n+1) = 0.4878048780), Sigma* = 820.000000 (n(2n+1) = 820), p_S^max closed form 1.194887e-02, herald statistics 1.194887e-02
+  bounded optimum for s1 = 1: sigma_max = [X + (X^2 + 4X)^(1/2)]/2 <= mu  <=>  X <= X_mu = mu^2/(1+mu)
+  10 dB, n = 30: barrier optimum X = 0.36818182, X_mu = 0.36818182, sigma_max = 0.81818182
+  exact asymptotic rates of ln(1/p_S^max(mu)) per detected photon:
+   dB  ln(1/mu)  s1=0: 2ln(1/mu)  s1=1: -ln[2mu^2/(1+mu)]  (ratio)  m=N: 1+2ln(1/mu)
+    6  0.5134    1.0267             0.8026                 (1.563)   2.0267
+    8  0.3197    0.6393             0.4922                 (1.540)   1.6393
+   10  0.2007    0.4013             0.3060                 (1.525)   1.4013
+   12  0.1264    0.2527             0.1915                 (1.516)   1.2527
+  prefactor of p_S^max(mu) for s1 = 1: (1-2X_mu)^(1/2) C(2n,n)/4^n ~ (1-2X_mu)^(1/2) (pi n)^(-1/2), so a finite-window slope exceeds the rate by about 1/(2n)
+== 2. Fig. 3 instance (pattern (1,1)): ln p_S in X (not quoted in the paper)
+  X = [0.36 0.36]: sigma_max = 0.98123 (20.2 dB), eigenvalues of the Hessian in X: [-1810.13655533     8.40070844]
+  (the Hessian in X is D^-1 [-Sigma - diag(n - <n>)] D^-1 with D = diag(X); ln p_S is concave in X where Sigma + diag(n - <n>) >= 0)
+  grid of 77483 admissible points in [-6, 0]^2: ln p_S is not concave in X at 313 of them, all with sigma_max >= 0.9667
+== 3. Gaussian estimate of Sec. V A for the configuration (4,3) with nu = -3.1118 (row 14 of qst_configs.ROWS)
+  pattern (4,3), N = 7: exact p_S^max = 1.4375e-05, estimate = 7.9560e-03, ratio = 0.00181
+  pattern (8,6), N = 14: exact p_S^max = 4.4785e-03, estimate = 2.7801e-03, ratio = 1.61
+  pattern (12,9), N = 21: exact p_S^max = 5.0474e-07, estimate = 1.5056e-03, ratio = 0.000335
+  pattern (16,12), N = 28: exact p_S^max = 1.6198e-03, estimate = 9.7516e-04, ratio = 1.66
+  herald statistics at the optimum for (4,3): p(4,3) = 1.4375e-05, p(5,3) = 9.8939e-03, p(4,4) = 9.1241e-03, p(3,3) = 1.3936e-02, p(5,4) = 2.7838e-05
+  patterns that lose one photon to register as (4,3): p(5,3)/p(4,3) = 688.3, p(4,4)/p(4,3) = 634.7 (Sec. S4, low fidelity of this configuration under loss)
+== 4. Growth rates of trials_summary.json in units of ln(1/mu), random m = 2 and 3, 6-12 dB
+  straight-line slopes over the largest third: 1.465 to 2.021
+  fits a + b N + c ln N over the largest half: 1.402 to 1.974
+== 5. Mean photon numbers of the heralding modes at the several-maxima examples (points of detection_rate_fidelity.json)
+  s=-0.8, nu=3.0, n=(4, 4), eta=0.3, bound=None dB: maximum 1: sum <n_j> = 26.10; maximum 2: sum <n_j> = 26.10; symmetric point: sum <n_j> = 26.00; ideal-detection optimum: sum <n_j> = 8.00
+  s=-0.8, nu=3.0, n=(4, 4), eta=0.3, bound=10 dB: maximum 1: sum <n_j> = 3.00; maximum 2: sum <n_j> = 3.00; symmetric point: sum <n_j> = 2.22; ideal-detection optimum: sum <n_j> = 2.22
+  s=-0.8, nu=16.0, n=(24, 24), eta=0.85, bound=10 dB: maximum 1: sum <n_j> = 3.68; maximum 2: sum <n_j> = 3.68; symmetric point: sum <n_j> = 3.32; ideal-detection optimum: sum <n_j> = 3.32
+  s=-0.8, nu=16.0, n=(24, 24), eta=0.9, bound=14 dB: maximum 1: sum <n_j> = 10.72; maximum 2: sum <n_j> = 10.72; symmetric point: sum <n_j> = 9.10; ideal-detection optimum: sum <n_j> = 9.10
+  truncation check: 24 more photons per heralding mode change F and the relative p_S at these points by at most 8.2e-15
+== 6. Dimension count of the polynomial route (not in the paper): det J = (-1)^(m+1) det(K)^2 det N with N = [[B*, K^-1], [K^-1, B]], and equal kernel dimensions
+  m = 1: |det J - (-1)^(m+1) det(K)^2 det N| / |det J| = 4.1e-16
+  m = 2: |det J - (-1)^(m+1) det(K)^2 det N| / |det J| = 1.5e-15
+  m = 3: |det J - (-1)^(m+1) det(K)^2 det N| / |det J| = 1.1e-15
+  m = 4: |det J - (-1)^(m+1) det(K)^2 det N| / |det J| = 9.1e-16

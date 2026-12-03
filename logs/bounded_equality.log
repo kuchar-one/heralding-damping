@@ -1,0 +1,6 @@
+unbounded optimum: theta* = (-2.2051, -0.6731), p_S^max = 2.782298e-02, sigma_max = 0.885021 (12.147 dB)
+fixed sigma_max = mu = 0.9639 (17.356 dB)
+local maximum on the boundary: theta = (-2.3974, -0.4941), ln p_S = -3.911231, singular values [0.9639   0.895818 0.213692]
+local maximum on the boundary: theta = (-1.9036, -0.6619), ln p_S = -3.856463, singular values [0.9639   0.873986 0.303439]
+local minimum between them: theta = (-2.0894, -0.5014), ln p_S = -4.151577, sigma_1 - sigma_2 = 1.5e-12
+number of local maxima: 2; ratio of their heights: 1.0563

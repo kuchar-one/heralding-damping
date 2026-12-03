@@ -1,0 +1,8 @@
+dB=None: ln(1/mu)=  thermal 0.0001  squeezed 0.0000  m2 -0.000-0.000 (linear 0.009-0.040)  m3 -0.001-0.013 (linear 0.017-0.033)  mN 1.0002
+dB=6: ln(1/mu)=0.5134  thermal 1.0267  squeezed 0.8026  m2 0.748-1.013 (linear 0.760-1.020)  m3 0.835-0.943 (linear 0.848-0.955)  mN 2.0267
+dB=8: ln(1/mu)=0.3197  thermal 0.6393  squeezed 0.4922  m2 0.457-0.630 (linear 0.468-0.637)  m3 0.513-0.582 (linear 0.526-0.595)  mN 1.6393
+dB=10: ln(1/mu)=0.2007  thermal 0.4013  squeezed 0.3060  m2 0.283-0.395 (linear 0.295-0.402)  m3 0.319-0.366 (linear 0.332-0.379)  mN 1.4013
+dB=12: ln(1/mu)=0.1264  thermal 0.2527  squeezed 0.1916  m2 0.177-0.249 (linear 0.189-0.255)  m3 0.200-0.233 (linear 0.213-0.246)  mN 1.2527
+dB=15: ln(1/mu)=0.0633  thermal 0.1265  squeezed 0.0954  m2 0.088-0.124 (linear 0.100-0.131)  m3 0.100-0.122 (linear 0.113-0.135)  mN 1.1265
+dB=20: ln(1/mu)=0.0200  thermal 0.0400  squeezed 0.0301  m2 0.028-0.039 (linear 0.036-0.058)  m3 0.031-0.047 (linear 0.045-0.060)  mN 1.0400
+random m = 2, 3 at 6-12 dB, rate / ln(1/mu): 1.402 to 1.974 (straight-line slopes 1.465 to 2.021)

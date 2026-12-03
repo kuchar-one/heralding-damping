@@ -1,0 +1,11 @@
+# Versions with which the stored outputs were checked (Python 3.11).  `pip install -e .` alone accepts any recent
+# versions (see pyproject.toml).
+numpy==2.4.4
+scipy==1.17.1
+sympy==1.14.0
+mpmath==1.3.0
+matplotlib==3.10.9
+numba==0.67.0
+llvmlite==0.49.0
+# optional, not Python packages, used only by extras/polynomial_route: PHCpack 2.4 (executable `phc`) and
+# Singular 4.3 (executable `Singular`)

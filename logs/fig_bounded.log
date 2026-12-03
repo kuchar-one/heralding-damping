@@ -1,0 +1,11 @@
+Fig. 4: pattern (3,3), 6 configurations: largest spread of the ratio over the configurations 0.015
+Fig. 4: best (3,3) configuration: qst2_2
+Fig. 4: three-mode sets qst3b, qst3c, pattern n1: largest factor between their curves and the drawn curve qst3a (where it exceeds 3e-4) 2.07
+Fig. 4: three-mode sets qst3b, qst3c, pattern n5: largest factor between their curves and the drawn curve qst3a (where it exceeds 3e-4) 3.01
+Fig. 4: squeezing at the unbounded optima of the 26 drawn sources: 12.79 to 19.97 dB
+Fig. 4: 15 dB keeps 98.91 to 100.00 % of p_S^max for the 24 sources with two heralding modes
+Fig. 4: 10 dB keeps 41.74 to 72.90 % of p_S^max for the 24 sources with two heralding modes
+Fig. 4: 6 dB keeps 1.70 to 12.49 % of p_S^max for the 24 sources with two heralding modes
+Fig. 4: 10 dB keeps 3.2 to 5.7 % for the three-mode sources with the pattern (5,5,5)
+written figures/bounded.pdf
+written figures/bounded_random.pdf

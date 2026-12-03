@@ -1,0 +1,7 @@
+source: s1 = (-0.9462+0.6972j)  s2 = (-0.9462-0.6972j)  nu12 = 1.2394  pattern (3, 3)
+unbounded optimum (ideal detection): theta = [-1.1715 -1.1715], X = [0.3099 0.3099], squeezing 14.74 dB, p_S (ideal) = 1.3201e-02, at eta = 0.95: registered p_S = 1.2257e-02, F = 0.8152
+12 dB optimum: mean photon numbers of the heralding modes [1.6455 1.6455] (pattern (3, 3))
+12 dB optimum (ideal detection): theta = [-1.2566 -1.2566], X = [0.2846 0.2846], squeezing 12.00 dB, p_S (ideal) = 1.1493e-02, at eta = 0.95: registered p_S = 1.0456e-02, F = 0.8282
+10 dB optimum: mean photon numbers of the heralding modes [1.0315 1.0315] (pattern (3, 3))
+10 dB optimum (ideal detection): theta = [-1.3674 -1.3674], X = [0.2548 0.2548], squeezing 10.00 dB, p_S (ideal) = 7.8735e-03, at eta = 0.95: registered p_S = 6.9945e-03, F = 0.8440
+check against Fig. 7: eta = 0.95, maximum of the registered p_S: F = 0.8145, p = 1.2263e-02; stored ideal-detection optimum: F = 0.8152, p = 1.2257e-02

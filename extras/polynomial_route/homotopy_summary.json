@@ -1,0 +1,118 @@
+{
+ "2": {
+  "instances": 3,
+  "runs": 9,
+  "mixed_volume": [
+   8
+  ],
+  "isolated": [
+   8,
+   8
+  ],
+  "locus": [
+   0,
+   0
+  ],
+  "unresolved": [
+   0,
+   0
+  ],
+  "physical": [
+   1
+  ],
+  "max_rel_dist": 3.1453469129159777e-15,
+  "time_double_median": 0.023380279541015625,
+  "time_dd_median": null,
+  "failures": [
+   0,
+   0
+  ]
+ },
+ "3": {
+  "instances": 3,
+  "runs": 9,
+  "mixed_volume": [
+   48
+  ],
+  "isolated": [
+   39,
+   40
+  ],
+  "locus": [
+   8,
+   8
+  ],
+  "unresolved": [
+   0,
+   0
+  ],
+  "physical": [
+   1
+  ],
+  "max_rel_dist": 4.6397512556767756e-14,
+  "time_double_median": 0.2977588176727295,
+  "time_dd_median": null,
+  "failures": [
+   0,
+   2
+  ]
+ },
+ "4": {
+  "instances": 3,
+  "runs": 12,
+  "mixed_volume": [
+   384
+  ],
+  "isolated": [
+   206,
+   219
+  ],
+  "locus": [
+   84,
+   115
+  ],
+  "unresolved": [
+   27,
+   58
+  ],
+  "physical": [
+   1
+  ],
+  "max_rel_dist": 1.8035295842404118e-13,
+  "time_double_median": 16.371006965637207,
+  "time_dd_median": 40.65843057632446,
+  "failures": [
+   39,
+   127
+  ]
+ },
+ "5": {
+  "instances": 1,
+  "runs": 1,
+  "mixed_volume": [
+   3840
+  ],
+  "isolated": [
+   1042,
+   1042
+  ],
+  "locus": [
+   1587,
+   1587
+  ],
+  "unresolved": [
+   823,
+   823
+  ],
+  "physical": [
+   1
+  ],
+  "max_rel_dist": 2.3460627307581464e-13,
+  "time_double_median": 745.1953785419464,
+  "time_dd_median": null,
+  "failures": [
+   973,
+   973
+  ]
+ }
+}

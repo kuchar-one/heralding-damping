@@ -1,0 +1,23 @@
+closed form against Newton's method
+  n = (1,): ln p_S^max = -1.386294361120 (closed form -1.386294361120), max|X - n/(N+1)| = 1.1e-16, Sigma* rel. dev. 6.7e-16, det rel. dev. 6.7e-16, Newton steps 4
+  n = (5,): ln p_S^max = -2.703367253198 (closed form -2.703367253198), max|X - n/(N+1)| = 0.0e+00, Sigma* rel. dev. 7.1e-16, det rel. dev. 4.4e-16, Newton steps 5
+  n = (40,): ln p_S^max = -4.701276570319 (closed form -4.701276570319), max|X - n/(N+1)| = 1.1e-16, Sigma* rel. dev. 1.7e-15, det rel. dev. 1.2e-15, Newton steps 9
+  n = (1, 1): ln p_S^max = -2.602689685444 (closed form -2.602689685444), max|X - n/(N+1)| = 1.1e-16, Sigma* rel. dev. 2.0e-15, det rel. dev. 3.3e-15, Newton steps 4
+  n = (3, 2): ln p_S^max = -3.765840495250 (closed form -3.765840495250), max|X - n/(N+1)| = 1.1e-16, Sigma* rel. dev. 2.1e-15, det rel. dev. 3.6e-15, Newton steps 5
+  n = (7, 1): ln p_S^max = -4.074208610959 (closed form -4.074208610959), max|X - n/(N+1)| = 1.1e-16, Sigma* rel. dev. 4.3e-15, det rel. dev. 6.0e-15, Newton steps 7
+  n = (2, 2, 2): ln p_S^max = -4.962678289697 (closed form -4.962678289697), max|X - n/(N+1)| = 5.6e-17, Sigma* rel. dev. 1.2e-15, det rel. dev. 2.2e-15, Newton steps 4
+  n = (1, 3, 5): ln p_S^max = -5.460248233694 (closed form -5.460248233694), max|X - n/(N+1)| = 5.6e-17, Sigma* rel. dev. 2.3e-15, det rel. dev. 3.8e-15, Newton steps 6
+  n = (4, 4, 4): ln p_S^max = -6.255756308943 (closed form -6.255756308943), max|X - n/(N+1)| = 5.6e-17, Sigma* rel. dev. 3.6e-16, det rel. dev. 1.7e-15, Newton steps 5
+  n = (2, 1, 3, 2): ln p_S^max = -6.280046535385 (closed form -6.280046535385), max|X - n/(N+1)| = 5.6e-17, Sigma* rel. dev. 1.0e-15, det rel. dev. 6.7e-16, Newton steps 7
+  n = (3, 3, 3, 3): ln p_S^max = -7.340817564233 (closed form -7.340817564233), max|X - n/(N+1)| = 5.6e-17, Sigma* rel. dev. 2.2e-15, det rel. dev. 4.6e-15, Newton steps 5
+  largest deviation: 8.9e-15
+ratio of 1/p_S^max to the estimate [(2 pi)^m det Sigma*]^(1/2); e/sqrt(2 pi) = 1.084438
+  m = 1: n = 1: 1.1284, n = 5: 1.0874, n = 50: 1.0845, n = 5000: 1.0844
+  m = 2: n = 1: 1.2405, n = 5: 1.1127, n = 50: 1.0872, n = 5000: 1.0845
+  m = 3: n = 1: 1.3545, n = 5: 1.1340, n = 50: 1.0893, n = 5000: 1.0845
+  m = 4: n = 1: 1.4750, n = 5: 1.1545, n = 50: 1.0912, n = 5000: 1.0845
+log-log slope d ln(1/p_S^max)/d ln n for the pattern (n, ..., n); (m + 1)/2 for large n
+  m = 1: n = 2..3: 0.838, n = 4..5: 0.902, n = 10..11: 0.955, n = 1000..1001: 1.000   [(m+1)/2 = 1.0]
+  m = 2: n = 2..3: 1.359, n = 4..5: 1.420, n = 10..11: 1.465, n = 1000..1001: 1.500   [(m+1)/2 = 1.5]
+  m = 3: n = 2..3: 1.848, n = 4..5: 1.915, n = 10..11: 1.963, n = 1000..1001: 2.000   [(m+1)/2 = 2.0]
+  m = 4: n = 2..3: 2.326, n = 4..5: 2.403, n = 10..11: 2.458, n = 1000..1001: 2.500   [(m+1)/2 = 2.5]

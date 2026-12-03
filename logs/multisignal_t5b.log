@@ -1,0 +1,21 @@
+   trial 0 n=(1, 1) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 4.05e-03, largest Hessian eigenvalue on the segment -1.35e+00
+   trial 0 n=(1, 1) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 4.34e-04, largest Hessian eigenvalue on the segment -1.46e+00
+   trial 1 n=(1, 2) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 2.88e-03, largest Hessian eigenvalue on the segment -1.20e+00
+   trial 1 n=(1, 2) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 2.90e-04, largest Hessian eigenvalue on the segment -1.30e+00
+   trial 2 n=(4, 1) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 4.18e-04, largest Hessian eigenvalue on the segment -1.09e+00
+   trial 2 n=(4, 1) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 4.38e-05, largest Hessian eigenvalue on the segment -1.20e+00
+   trial 3 n=(4, 2) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.80e-03, largest Hessian eigenvalue on the segment -7.22e+00
+   trial 3 n=(4, 2) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.83e-04, largest Hessian eigenvalue on the segment -7.43e+00
+   trial 4 n=(2, 3) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.16e-03, largest Hessian eigenvalue on the segment -4.37e+00
+   trial 4 n=(2, 3) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.09e-04, largest Hessian eigenvalue on the segment -4.60e+00
+   trial 5 n=(3, 4) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.05e-03, largest Hessian eigenvalue on the segment -1.56e+01
+   trial 5 n=(3, 4) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.95e-04, largest Hessian eigenvalue on the segment -1.60e+01
+   trial 6 n=(2, 4) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 1.11e-03, largest Hessian eigenvalue on the segment -3.84e+00
+   trial 6 n=(2, 4) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 9.97e-05, largest Hessian eigenvalue on the segment -4.07e+00
+   trial 7 n=(3, 2) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 9.63e-04, largest Hessian eigenvalue on the segment -2.17e+00
+   trial 7 n=(3, 2) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 9.73e-05, largest Hessian eigenvalue on the segment -2.40e+00
+   trial 8 n=(2, 3) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 3.76e-04, largest Hessian eigenvalue on the segment -3.20e+00
+   trial 8 n=(2, 3) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 3.84e-05, largest Hessian eigenvalue on the segment -3.45e+00
+   trial 9 n=(4, 1) eta=0.9: |grad| at lossy optimum < 1e-5, distance from the n/eta start 5.40e-03, largest Hessian eigenvalue on the segment -2.27e+00
+   trial 9 n=(4, 1) eta=0.99: |grad| at lossy optimum < 1e-5, distance from the n/eta start 5.36e-04, largest Hessian eigenvalue on the segment -2.40e+00
+   largest Hessian eigenvalue over all cases: -1.09e+00

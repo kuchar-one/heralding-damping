@@ -1,0 +1,17 @@
+\begin{table}[t]
+	\centering
+	\caption{PHCpack runs for random configurations with complex control parameters drawn as in Table~\ref{tab:newton}, with $m$ heralding modes: three instances each for $m=2$, $3$ and $4$ and one for $m=5$. Each instance with $m\le4$ was solved with a fixed seed and with two random seeds, and for $m=4$ also in double-double precision. The instance with $m=5$ was solved once. Paths: the number of paths of the polyhedral homotopy, equal to the mixed volume, which is $2^mm!$ for these instances. The endpoints of all paths, including failed ones, are classified, so the columns do not add up to the number of paths. Corank two: endpoints at which $J$ has a two-dimensional kernel, merged when they agree to a relative tolerance of $10^{-3}$; for $m\ge4$ this locus is positive-dimensional, and the entry counts merged clusters of endpoints rather than roots. Isolated: distinct endpoints of the other paths that Newton's method refines to a regular root. Unresolved: the remaining finite endpoints, merged in the same way. Failed: paths that PHCpack counts as failures. Ranges are over instances and runs. Time: wall-clock time on one core in seconds, the median of the double-precision runs for $m\le4$ and the single run for $m=5$, with double-double precision in brackets. Every run found exactly one physical root.}
+	\label{tab:roots}
+	\small
+	\setlength{\tabcolsep}{2pt}
+	\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}ccccccc@{}}
+		\toprule
+		$m$ & paths & isolated & corank two & unresolved & failed & time (s) \\
+		\midrule
+		2 & 8 & 8 & 0 & 0 & 0 & $<0.1$ \\
+		3 & 48 & 39--40 & 8 & 0 & 0--2 & 0.3 \\
+		4 & 384 & 206--219 & 84--115 & 27--58 & 39--127 & 16.4 (41) \\
+		5 & 3840 & 1042 & 1587 & 823 & 973 & 745.2 \\
+		\bottomrule
+	\end{tabular*}
+\end{table}

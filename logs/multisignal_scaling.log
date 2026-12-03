@@ -1,0 +1,13 @@
+S=2 signal modes, m=2 heralding modes, random complex B (sigma_max(B_ss)=0.3), patterns (n,n)
+   trial 0 n=1: p_S^max 3.809568e-02, brute force 3.809568e-02, rel. diff 9.7e-15
+   trial 0 n=2: p_S^max 1.102796e-02, brute force 1.102796e-02, rel. diff 6.3e-16
+   trial 0: -ln p_S^max at n=1..128: [ 3.268  4.507  5.633  6.814  7.897  8.942  9.984 11.025]
+      local exponents: [1.788 1.624 1.703 1.562 1.508 1.503 1.502]; n=128: double vs 40 digits rel. diff 1.5e-14, (1/p_S^max)/Gaussian estimate = 1.1830, squeezing 32.6 dB
+   trial 1 n=1: p_S^max 6.103338e-02, brute force 6.103338e-02, rel. diff 6.8e-16
+   trial 1 n=2: p_S^max 2.268807e-02, brute force 2.268807e-02, rel. diff 1.1e-15
+   trial 1: -ln p_S^max at n=1..128: [ 2.796  3.786  4.826  5.875  6.927  7.983  9.042 10.099]
+      local exponents: [1.428 1.501 1.513 1.518 1.523 1.527 1.526]; n=128: double vs 40 digits rel. diff 1.8e-13, (1/p_S^max)/Gaussian estimate = 1.1449, squeezing 32.7 dB
+   trial 2 n=1: p_S^max 5.040449e-02, brute force 5.040449e-02, rel. diff 7.6e-15
+   trial 2 n=2: p_S^max 1.792810e-02, brute force 1.792810e-02, rel. diff 1.5e-15
+   trial 2: -ln p_S^max at n=1..128: [ 2.988  4.021  5.051  6.079  7.112  8.149  9.187 10.225]
+      local exponents: [1.491 1.485 1.483 1.491 1.495 1.498 1.499]; n=128: double vs 40 digits rel. diff 4.5e-15, (1/p_S^max)/Gaussian estimate = 1.1684, squeezing 32.6 dB

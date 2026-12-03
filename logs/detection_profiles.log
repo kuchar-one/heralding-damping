@@ -1,0 +1,23 @@
+source s = -0.5, nu12 = 5.0, pattern (4,4), bound 16 dB (mu = 0.950993)
+corners of Omega_mu at theta_1 - theta_2 = -2.1737, 2.1737; sigma_2/mu there 1.00000000
+heralding photons on average along the boundary: largest (14.51) at theta_1 - theta_2 = -2.175 (grid step 0.005), 8.88 on the axis
+eta = 0.22: 2 local maxima: u = -2.174 (corner, +0.00000), u = +2.174 (corner, +0.00000); best maximum above the best point on the axis by 25.24 %; p_S at the best maximum 5.250e-03
+    heralding photons on average: at the maxima 14.5, 14.5; at the best point on the axis 8.9 (depth below the boundary 0)
+    fidelity: at the maxima 0.011, 0.011; at the best point on the axis 0.060 (90 instead of 60 photons per heralding mode change F by at most 4e-14)
+eta = 0.34: 2 local maxima: u = -1.821 (boundary, +0.00000), u = +1.821 (boundary, +0.00000); best maximum above the best point on the axis by 1.38 %; p_S at the best maximum 7.899e-03
+    heralding photons on average: at the maxima 10.8, 10.8; at the best point on the axis 8.9 (depth below the boundary 0)
+    fidelity: at the maxima 0.063, 0.063; at the best point on the axis 0.150 (90 instead of 60 photons per heralding mode change F by at most 0e+00)
+eta = 0.365: 3 local maxima: u = -1.360 (boundary, +0.00000), u = +0.000 (boundary, -0.00011), u = +1.360 (boundary, +0.00000); best maximum above the best point on the axis by 0.01 %; p_S at the best maximum 8.463e-03
+    heralding photons on average: at the maxima 9.5, 8.9, 9.5; at the best point on the axis 8.9 (depth below the boundary 0)
+    fidelity: at the maxima 0.110, 0.170, 0.110; at the best point on the axis 0.170 (90 instead of 60 photons per heralding mode change F by at most 8e-17)
+eta = 0.38: 1 local maximum: u = +0.000 (boundary, +0.00000); best maximum above the best point on the axis by 0.00 %; p_S at the best maximum 8.852e-03
+    heralding photons on average: at the maxima 8.9; at the best point on the axis 8.9 (depth below the boundary 0)
+    fidelity: at the maxima 0.182; at the best point on the axis 0.182 (90 instead of 60 photons per heralding mode change F by at most 6e-17)
+the maxima leave the corners at eta = 0.2785 and move along the boundary towards the axis; a third maximum appears on the axis at eta = 0.3552; the maxima away from the axis disappear at eta_c = 0.3674 (bisection to 2.9e-05)
+below eta = 0.1857, besides the maxima at the corners, a lower local maximum lies inside Omega_mu on the axis
+the three maxima are equally high at eta = 0.3654; below, the two off the axis are the highest, above, the one on the axis
+largest efficiency with several maxima: eta_c = 0.3674
+without a bound, eta = 0.22: 2 local maxima (interior, interior) at theta_1 - theta_2 = -1.697, +1.697; best maximum above the best point on the axis by 1.66 %
+without a bound, largest efficiency with several maxima: eta_c = 0.3205 (bisection to 3.9e-05)
+ideal detection (eta = 1): 1 local maximum, on the symmetry axis: True
+written detection_profiles.json
