@@ -11,10 +11,12 @@ Aghaee Rad et al. (Supplementary Information, Sec. VII A): two squeezers with 6 
 splitter with the transmission 75 %, n = 2; the stated lossless probability is 7.35 %.
 
 For each source the script gives the damping optimum without a bound, with the bound equal to the squeezing of the
-design, and with a bound of 12 dB."""
+design, and with a bound of 12 dB.  It also stores the gain against the squeezing bound, from the squeezing of the
+design upwards in steps of 0.1 dB, in data/applications_squeezing_limited.json (drawn by fig_applications.py)."""
 import numpy as np
 from heralding_damping import core
 from heralding_damping import applications as ap
+from heralding_damping.data_io import write_json
 
 
 def larsen():
@@ -47,13 +49,30 @@ def report(name, A, n):
     print(line)
 
 
+def curve(A, n, top_dB, step=0.1):
+    """Gain of the bounded damping optimum over the design against the squeezing bound, from the squeezing of the
+    design to top_dB, and the bound from which the unbounded optimum is admissible."""
+    A = A.astype(complex)
+    own = float(ap.squeezings_dB(A)[0])
+    free = float(ap.squeezings_dB(core.damped_matrix(A, ap.optimum(A, n))[0])[0])
+    bounds = np.round(np.arange(own, top_dB + 0.5 * step, step), 10)
+    gains = [float(ap.gain(A, n, ap.optimum(A, n, bound_dB=b))) for b in bounds]
+    return dict(n=list(n), design_dB=round(own, 10), unbounded_dB=free, bound_dB=bounds.tolist(), gain=gains)
+
+
 if __name__ == "__main__":
+    out = {}
     A = larsen()
     p_loss = ap.LossyHerald(A, None, (3, 3, 3), extra=24, K0=120).evaluate(np.zeros(3), (0.806, 0.798, 0.788))[0]
     print(f"Larsen et al.: normal-mode squeezings {np.round(ap.squeezings_dB(A), 2)} dB; pattern (3,3,3) with the transmissions 80.6, 79.8 and 78.8 %"
           f" of the heralding modes: p_S = {p_loss:.3e} (measured 2.9e-4)")
     for n in ((3, 3, 3), (4, 4, 4), (3, 3, 5)):
         report("Larsen et al.", A, n)
+        out["larsen " + ",".join(map(str, n))] = curve(A, n, 16.0)
     A = aurora_cell()
     print(f"Aghaee Rad et al.: normal-mode squeezings {np.round(ap.squeezings_dB(A), 2)} dB (stated lossless p_S for n = 2: 7.35 %)")
     report("Aghaee Rad et al.", A, (2,))
+    out["aghaee rad 2"] = curve(A, (2,), 12.0)
+    for c in out.values():                                   # the gain grows with the bound and saturates at the unbounded optimum
+        assert np.all(np.diff(c["gain"]) > -1e-9) and abs(c["gain"][-1] / max(c["gain"]) - 1) < 1e-9
+    write_json(out, "data/applications_squeezing_limited.json", indent=1)

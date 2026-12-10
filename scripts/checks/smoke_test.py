@@ -12,8 +12,8 @@
    fock_multimode.py, chain_supremum.py, displacement_checks.py, detection_etac_table.py, supplement_tables.py,
    trials_bounds.py, trials_displaced.py, bounded_equality.py, pacs_bounded.py, worked_example_10dB.py,
    bench_newton_slow.py, fig_tilting.py, fig_landscape.py, fig_scaling.py, fig_bounded.py, fig_shapes.py,
-   fig_heuristic.py, the four scripts of scripts/signal/, and erkilic_chain.py, turek_opa.py and squeezing_limited.py of
-   scripts/applications/) is compared with the stored logs, and every figure script
+   fig_heuristic.py, fig_applications.py, the four scripts of scripts/signal/, and erkilic_chain.py, turek_opa.py and
+   squeezing_limited.py of scripts/applications/) is compared with the stored logs, and every figure script
    is checked to write its figures.  The logs are compared number by number (log_differences): the text between the
    numbers must agree up to whitespace, and the numbers within a relative 1e-6 after allowing for the rounding to the
    printed digits (a value on a rounding boundary may print with a last digit one apart on another machine), except
@@ -250,6 +250,7 @@ def main():
                         ("scripts/ideal/chain_supremum.py", "logs/chain_supremum.log"), ("scripts/bounded/bounded_equality.py", "logs/bounded_equality.log"), ("scripts/scaling/pacs_bounded.py", "logs/pacs_bounded.log"),
                         ("scripts/figures/fig_tilting.py", "logs/fig_tilting.log"), ("scripts/figures/fig_landscape.py", "logs/fig_landscape.log"), ("scripts/figures/fig_scaling.py", "logs/fig_scaling.log"), ("scripts/figures/fig_bounded.py", "logs/fig_bounded.log"),
                         ("scripts/figures/fig_shapes.py", "logs/fig_shapes.log"), ("scripts/figures/fig_heuristic.py", "logs/fig_heuristic.log"),
+                        ("scripts/figures/fig_applications.py", "logs/fig_applications.log"),
                         ("scripts/bounded/worked_example_10dB.py", "logs/worked_example_10dB.log"), ("scripts/ideal/bench_newton_slow.py", "logs/bench_newton_slow.log"),
                         ("scripts/signal/multimode_signal.py", "logs/multimode_signal.log"), ("scripts/signal/multisignal_checks.py", "logs/multisignal_checks.log"),
                         ("scripts/signal/multisignal_scaling.py", "logs/multisignal_scaling.log"), ("scripts/signal/multisignal_t5b.py", "logs/multisignal_t5b.log"),
@@ -266,7 +267,8 @@ def main():
             print("        ", d)
     for script, fig in (("scripts/figures/fig_tilting.py", "figures/tilting.pdf"), ("scripts/figures/fig_landscape.py", "figures/landscape.pdf"), ("scripts/figures/fig_scaling.py", "figures/scaling.pdf"), ("scripts/figures/fig_bounded.py", "figures/bounded.pdf"), ("scripts/figures/fig_bounded.py", "figures/bounded_random.pdf"),
                         ("scripts/figures/fig_detection.py", "figures/detection.pdf"), ("scripts/figures/fig_detection.py", "figures/detection_etac.pdf"), ("scripts/figures/fig_shapes.py", "figures/shapes.pdf"),
-                        ("scripts/figures/fig_detection.py", "figures/rate_fidelity.pdf"), ("scripts/figures/fig_heuristic.py", "figures/heuristic.pdf")):
+                        ("scripts/figures/fig_detection.py", "figures/rate_fidelity.pdf"), ("scripts/figures/fig_heuristic.py", "figures/heuristic.pdf"),
+                        ("scripts/figures/fig_applications.py", "figures/applications_fock_idler.pdf"), ("scripts/figures/fig_applications.py", "figures/applications_chain_bound.pdf")):
         try:
             dt = run(script, [], tmp)
             ok = os.path.getsize(os.path.join(tmp, fig)) > 1000
