@@ -5,11 +5,13 @@
   "creators": [
     {
       "name": "Kuchař, Vojtěch",
-      "affiliation": "Palacký University Olomouc; Technical University of Denmark"
+      "affiliation": "Palacký University Olomouc; Technical University of Denmark",
+      "orcid": "0009-0000-6243-4865"
     },
     {
       "name": "Fiurášek, Jaromír",
-      "affiliation": "Palacký University Olomouc"
+      "affiliation": "Palacký University Olomouc",
+      "orcid": "0000-0002-6316-6812"
     }
   ],
   "license": "mit",
