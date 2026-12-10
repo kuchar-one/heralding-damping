@@ -92,6 +92,13 @@ logged detection_rate_fidelity.log scripts/detection/detection_rate_fidelity.py
 step scripts/detection/detection_summary.py
 logged detection_squeezing_at_maxima.log scripts/detection/detection_squeezing_at_maxima.py
 
+# Applications to published schemes (not in arXiv v1; 20 s)
+logged erkilic_chain.log scripts/applications/erkilic_chain.py
+logged turek_opa.log scripts/applications/turek_opa.py
+logged turek_opa_lossy.log scripts/applications/turek_opa_lossy.py
+logged squeezing_limited.log scripts/applications/squeezing_limited.py
+logged hanamura_generators.log scripts/applications/hanamura_generators.py
+
 # Numbers from closed forms and stored data, and the tables of the Supplemental Material
 logged analytic_numbers.log scripts/scaling/analytic_numbers.py
 logged supplement_tables.log scripts/tables/supplement_tables.py

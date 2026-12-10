@@ -12,7 +12,8 @@
    fock_multimode.py, chain_supremum.py, displacement_checks.py, detection_etac_table.py, supplement_tables.py,
    trials_bounds.py, trials_displaced.py, bounded_equality.py, pacs_bounded.py, worked_example_10dB.py,
    bench_newton_slow.py, fig_tilting.py, fig_landscape.py, fig_scaling.py, fig_bounded.py, fig_shapes.py,
-   fig_heuristic.py, and the four scripts of scripts/signal/) is compared with the stored logs, and every figure script
+   fig_heuristic.py, the four scripts of scripts/signal/, and erkilic_chain.py, turek_opa.py and squeezing_limited.py of
+   scripts/applications/) is compared with the stored logs, and every figure script
    is checked to write its figures.  The logs are compared number by number (log_differences): the text between the
    numbers must agree up to whitespace, and the numbers within a relative 1e-6 after allowing for the rounding to the
    printed digits (a value on a rounding boundary may print with a last digit one apart on another machine), except
@@ -251,7 +252,9 @@ def main():
                         ("scripts/figures/fig_shapes.py", "logs/fig_shapes.log"), ("scripts/figures/fig_heuristic.py", "logs/fig_heuristic.log"),
                         ("scripts/bounded/worked_example_10dB.py", "logs/worked_example_10dB.log"), ("scripts/ideal/bench_newton_slow.py", "logs/bench_newton_slow.log"),
                         ("scripts/signal/multimode_signal.py", "logs/multimode_signal.log"), ("scripts/signal/multisignal_checks.py", "logs/multisignal_checks.log"),
-                        ("scripts/signal/multisignal_scaling.py", "logs/multisignal_scaling.log"), ("scripts/signal/multisignal_t5b.py", "logs/multisignal_t5b.log")):
+                        ("scripts/signal/multisignal_scaling.py", "logs/multisignal_scaling.log"), ("scripts/signal/multisignal_t5b.py", "logs/multisignal_t5b.log"),
+                        ("scripts/applications/erkilic_chain.py", "logs/erkilic_chain.log"), ("scripts/applications/turek_opa.py", "logs/turek_opa.log"),
+                        ("scripts/applications/squeezing_limited.py", "logs/squeezing_limited.log")):
         try:
             dt = run(script, [], tmp)
             diffs = log_differences(run.stdout, open(os.path.join(REPO, log)).read())

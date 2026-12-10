@@ -1,0 +1,6 @@
+Larsen et al.: normal-mode squeezings [10. 10.  8.  8.] dB; pattern (3,3,3) with the transmissions 80.6, 79.8 and 78.8 % of the heralding modes: p_S = 3.163e-04 (measured 2.9e-4)
+Larsen et al., pattern (3, 3, 3): design 10.00 dB, p_S = 8.5470e-04, mean photon numbers [1.42 1.42 1.42] | unbounded: gain 1.535 at 13.16 dB | bound of the design: gain 1.000 at 10.00 dB | 12 dB: gain 1.464 at 12.00 dB
+Larsen et al., pattern (4, 4, 4): design 10.00 dB, p_S = 2.1173e-04, mean photon numbers [1.42 1.42 1.42] | unbounded: gain 2.546 at 14.51 dB | bound of the design: gain 1.000 at 10.00 dB | 12 dB: gain 2.013 at 12.00 dB
+Larsen et al., pattern (3, 3, 5): design 10.00 dB, p_S = 2.4068e-04, mean photon numbers [1.42 1.42 1.42] | unbounded: gain 2.218 at 14.41 dB | bound of the design: gain 1.029 at 10.00 dB | 12 dB: gain 1.862 at 12.00 dB
+Aghaee Rad et al.: normal-mode squeezings [6. 6.] dB (stated lossless p_S for n = 2: 7.35 %)
+Aghaee Rad et al., pattern (2,): design 6.00 dB, p_S = 7.3524e-02, mean photon numbers [0.558] | unbounded: gain 1.548 at 10.59 dB | bound of the design: gain 1.000 at 6.00 dB | 12 dB: gain 1.548 at 10.59 dB
