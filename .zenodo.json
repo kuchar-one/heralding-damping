@@ -1,0 +1,32 @@
+{
+  "title": "heralding-damping: code and data for \"Efficient maximization of the heralding probability of non-Gaussian state preparation\"",
+  "upload_type": "software",
+  "description": "<p>Code and data for V. Kuchař and J. Fiurášek, <em>Efficient maximization of the heralding probability of non-Gaussian state preparation</em>, arXiv:2611.36011 (2026).</p><p>Every figure, table and number of the paper that comes from a computation can be regenerated from this archive. The outputs of all computations (data, logs, LaTeX tables and figures) are stored, so the figures and the summary numbers can be checked within minutes, and every data file can be recomputed from the scripts. See README.md for installation, the commands and the map from the paper to the scripts.</p>",
+  "creators": [
+    {
+      "name": "Kuchař, Vojtěch",
+      "affiliation": "Palacký University Olomouc; Technical University of Denmark"
+    },
+    {
+      "name": "Fiurášek, Jaromír",
+      "affiliation": "Palacký University Olomouc"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "heralded state preparation",
+    "non-Gaussian states",
+    "Gaussian boson sampling",
+    "photon-number-resolving detection",
+    "quantum optics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2611.36011",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

@@ -2,10 +2,11 @@
 detection, decibel by decibel.
 bounded.pdf, one column: the configurations of Fiurasek, QST 11, 035074 (2026): p_S^max with the bound relative to the
     unbounded maximum on a linear scale; for (4,2), (4,3) and (5,2) two lines bound the range over the configurations,
-    and the best (3,3) configuration is drawn thick (bounded_qst.jsonl).
+    and the best (3,3) configuration is drawn thick (bounded_qst.jsonl).  Each pattern also has its own marker, so
+    that the figure does not rely on color alone.
 bounded_random.pdf, two panels:
 (a) random sources (distribution of Table S1), complex B: median of the same ratio for m = 2, 3, 5, 8, 12
-    (bounded_complex_m{m}.jsonl).
+    (bounded_complex_m{m}.jsonl).  Each m has its own color and marker, in both panels.
 (b) the fraction of degenerate optima, sigma_1 = sigma_2 = mu, for real and complex B (bounded_{kind}_m{m}.jsonl).
 The effect of the bound under detector loss is in fig_detection.py (Figs. 6 and S3)."""
 import json, os, glob, collections
@@ -22,6 +23,7 @@ plt.rcParams.update({'xtick.labelsize': 8, 'ytick.labelsize': 8, 'axes.labelsize
 fig, ax = plt.subplots(1, 1, figsize=(3.4, 2.55))
 recs = read_jsonl(os.path.join(HERE, "bounded_qst.jsonl"))
 cols = {(3, 3): 'C0', (4, 2): 'C1', (4, 3): 'C2', (5, 2): 'C3'}
+marks = {(4, 2): ('o', (7.0, 11.0)), (4, 3): ('s', (8.0, 12.0)), (5, 2): ('^', (9.0, 13.0))}   # marker, at these bounds (dB)
 two = [r for r in recs if r["name"].startswith("qst2_")]
 from matplotlib.patches import Patch
 handles = []
@@ -31,8 +33,10 @@ for n in ((4, 2), (4, 3), (5, 2)):   # range over the configurations of each pat
     dB = np.array([b["dB"] for b in rs[0]["bounds"]])
     R_ = np.array([[b["lnp_ratio"] for b in r["bounds"]] for r in rs])
     ax.fill_between(dB, np.exp(R_.min(axis=0)), np.exp(R_.max(axis=0)), color=cols[n], alpha=0.12, lw=0)
-    ax.plot(dB, np.exp(R_.min(axis=0)), color=cols[n], lw=1.0); ax.plot(dB, np.exp(R_.max(axis=0)), color=cols[n], lw=1.0)
-    handles.append(Line2D([0], [0], color=cols[n], lw=1.0, label=f"$({n[0]},{n[1]})$"))
+    mk, at = marks[n]
+    mkw = dict(marker=mk, markevery=[int(np.argmin(abs(dB - a))) for a in at], ms=3.6, mfc='white', mec=cols[n], mew=0.9)
+    ax.plot(dB, np.exp(R_.min(axis=0)), color=cols[n], lw=1.0, **mkw); ax.plot(dB, np.exp(R_.max(axis=0)), color=cols[n], lw=1.0, **mkw)
+    handles.append(Line2D([0], [0], color=cols[n], lw=1.0, marker=mk, ms=3.6, mfc='white', mec=cols[n], mew=0.9, label=f"$({n[0]},{n[1]})$"))
 best = max((r for r in two if tuple(int(v) for v in r["n"]) == (3, 3)), key=lambda r: r["unbounded"]["lnp"])
 dB = np.array([b["dB"] for b in best["bounds"]])
 ax.plot(dB, np.exp([b["lnp_ratio"] for b in best["bounds"]]), color='C0', lw=2.0)
@@ -78,11 +82,15 @@ fig, axes = plt.subplots(1, 2, figsize=(6.4, 3.0))
 # (a)
 ax = axes[0]
 cm = {2: 'C0', 3: 'C1', 5: 'C2', 8: 'C3', 12: 'C4'}
+mm = {2: 'o', 3: 's', 5: '^', 8: 'D', 12: 'v'}   # markers, so that m is not told by color alone
+def mkw(m, filled=True, start=1, last=20):   # every 5 dB from the bound start + (index of m), up to last dB
+    return dict(marker=mm[m], markevery=list(range(start - 1 + [2, 3, 5, 8, 12].index(m), last, 5)), ms=3.4, mec=cm[m],
+                mew=0.9, mfc=cm[m] if filled else 'white')
 for m in (2, 3, 5, 8, 12):
     rr = read_jsonl(os.path.join(HERE, f"bounded_complex_m{m}.jsonl"))
     dBs = list(range(1, 31))
     med = [np.exp(np.median([next(b for b in r["bounds"] if b["dB"] == d)["lnp_ratio"] for r in rr])) for d in dBs]
-    ax.semilogy(dBs, med, color=cm[m], lw=1.3, label=f"$m={m}$")
+    ax.semilogy(dBs, med, color=cm[m], lw=1.3, label=f"$m={m}$", **mkw(m))
 ax.set_xlim(2, 30); ax.set_ylim(1e-25, 3)
 ax.set_xlabel("squeezing bound (dB)"); ax.set_ylabel(r"median $p_S^{\max}(\mu)\,/\,p_S^{\max}$")
 ax.set_title("(a) random sources", fontsize=10)
@@ -95,12 +103,13 @@ for kind, ls in (("real", '-'), ("complex", '--')):
         rr = read_jsonl(os.path.join(HERE, f"bounded_{kind}_m{m}.jsonl"))
         dBs = list(range(1, 31))
         frac = [np.mean([next(b for b in r["bounds"] if b["dB"] == d).get("degenerate", False) for r in rr]) for d in dBs]
-        ax.plot(dBs, frac, color=cm[m], lw=1.2, ls=ls)
+        ax.plot(dBs, frac, color=cm[m], lw=1.2, ls=ls, **mkw(m, filled=(kind == "real"), start=2, last=22))
 ax.set_xlim(1, 30); ax.set_ylim(0, 1)
 ax.set_xlabel("squeezing bound (dB)"); ax.set_ylabel(r"fraction of degenerate optima")
 ax.set_title("(b) degenerate optima", fontsize=10)
 from matplotlib.lines import Line2D
-ax.legend(handles=[Line2D([0], [0], color='0.3', ls='-', lw=1.2, label='real $B$'), Line2D([0], [0], color='0.3', ls='--', lw=1.2, label='complex $B$')],
+ax.legend(handles=[Line2D([0], [0], color='0.3', ls='-', lw=1.2, marker='o', ms=3.4, mfc='0.3', mec='0.3', mew=0.9, label='real $B$'),
+                   Line2D([0], [0], color='0.3', ls='--', lw=1.2, marker='o', ms=3.4, mfc='white', mec='0.3', mew=0.9, label='complex $B$')],
           loc='upper right', fontsize=8, handlelength=2.2, frameon=False)
 
 fig.tight_layout(w_pad=0.8)
