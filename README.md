@@ -100,6 +100,7 @@ scripts/
   scaling/           photon-number scaling (Sec. V, App. D, Suppl. Sec. S1)
   detection/         imperfect detection (Sec. VI, App. E, Suppl. Sec. S4, Table S2)
   signal/            several signal modes (Suppl. Sec. S5, Table S3)
+  applications/      published schemes: reproduced probabilities and their damping optima (not in arXiv v1, see below)
   figures/           one script per figure (or pair of figures)
   tables/            the LaTeX tables of the Supplemental Material
 data/                stored outputs of the computations: JSON, and JSON lines compressed as .jsonl.gz
@@ -132,6 +133,7 @@ restricts every scan to its first `k` items. All random instances are seeded.
 | `qst_configs` | the 24 two-mode configurations of Fiurášek (2026), Table 1 |
 | `weights` | exact weights W_n of Eq. (8), the squared Fock amplitudes of the reference source summed over the signal photon number, from the Taylor coefficients of the exponent |
 | `multisignal` | several signal modes (Suppl. Sec. S5): moments, Newton's method and the herald statistics with lossy detectors for S signal modes, used by `scripts/signal/` |
+| `applications` | helpers of `scripts/applications/`: sources given as circuits (symplectic matrices to the matrix A), exact heralding probabilities and heralded states, the damping optimum with and without a squeezing bound, and the heralded state registered by lossy detectors (`LossyHerald`: probability and fidelity for any damping from one amplitude tensor) |
 | `fock` | brute-force Fock amplitudes on a truncated Fock grid (the reference of `scripts/checks/verify.py` and of the tests) |
 | `data_io` | reading and writing outputs, `HD_OUTDIR` and `HD_LIMIT` |
 
@@ -144,8 +146,10 @@ Fock-space construction, the gradient and Hessian against finite differences (wi
 concavity of ln p_S and convexity of Ω and Ω_μ, uniqueness of the maximum and mean matching from many starting
 points, the closed forms for one heralding mode, the continuation for large patterns, the 24 configurations of
 Fiurášek (2026), the barrier method against SLSQP and the KKT condition, the compiled evaluator for imperfect
-detection against the NumPy reference and finite differences, and the moments, the lossy herald statistics and the
-uniqueness of the optimum for several signal modes. `python -m pytest -m slow` runs the smoke test. The
+detection against the NumPy reference and finite differences, the moments, the lossy herald statistics and the
+uniqueness of the optimum for several signal modes, and the published schemes of `scripts/applications/` (the circuit
+matrices against closed forms, the reproduced probabilities, the gains, and the lossy-detector model against sums over
+the arriving photon numbers). `python -m pytest -m slow` runs the smoke test. The
 fast tests run on every push (`.github/workflows/tests.yml`).
 
 The smoke test allows for the round-off differences between machines and linear-algebra libraries. Rerun records
@@ -228,6 +232,23 @@ text quotes: `tab:rates` (Suppl. Sec. S1), `tab:newton-scale` (Suppl. Sec. S2) a
 | Suppl. Sec. S6 | no direct coupling: the supremum 1/64 approached but not attained, Newton's method drifts along −ℓ | `ideal/chain_supremum.py` | `logs/chain_supremum.log` | 1 s |
 | Secs. II–III, Apps. A–B | the identities of the paper against Fock-space constructions and finite differences | `checks/verify.py`, `checks/displacement_checks.py` | `logs/verify.log`, `logs/displacement_checks.log` | 3 min, 1 s |
 | Sec. IV, Fig. 4 | the 24 configurations of Fiurášek (2026), Table 1, reproduced by Newton's method | `checks/qst_verify.py` | `logs/qst_verify.log` | 1 s |
+
+### Applications to published schemes
+
+These computations are not in arXiv:2611.36011v1. They apply the method to sources from the literature and are
+prepared for the journal version of the paper. Every script builds the published source from the parameters stated in the reference, reproduces the published success
+probability where one is given, and then optimizes the damping. All probabilities are those of the lossless source
+with ideal photon-number-resolving detectors unless the row says otherwise.
+
+| scheme | result | script | output | time |
+| --- | --- | --- | --- | --- |
+| Erkılıç et al., npj Quantum Inf. 12, 157 (2026): iterated amplifier scheme, six and seven rounds | their probabilities 1.55×10⁻⁴ and 5.5×10⁻⁵ reproduced (1.559×10⁻⁴, 5.609×10⁻⁵); one round with one PNR detector on the same seed heralds the same state with p_S = 1.15 % and 1.13 %, a factor of 73.9 and 201.6, at the same largest normal-mode squeezing (9.25 and 10.18 dB); re-optimizing the chain alone gives 14 % and 23 %; with detectors of equal efficiency both schemes herald the same mixed state, so the factors hold at every efficiency (65 and 179 if the single detector has 0.90 against 0.95) | `applications/erkilic_chain.py` | `logs/erkilic_chain.log` | 1 s |
+| Turek, Sun and Yao, arXiv:2605.23617, Table V: amplifier with a heralded Fock-state idler | the eight values of P_Fock P_sv reproduced within 1 %; gains between 3.2 and 2.3×10⁵, of which 3 to 1.2×10⁴ come from the pump of the Fock-state source alone and up to 19 from the joint optimization; the largest squeezing falls from 14.7 dB to between 8.3 and 14.5 dB | `applications/turek_opa.py` | `data/applications_turek_opa.json`, `logs/turek_opa.log` | 1 s |
+| the same sources with detectors of efficiency 0.99, 0.98, 0.95 and 0.90 | largest p_S at the fidelity of the published source: factors between 2.3 and 8×10³ (2.7 to 8×10³ at efficiency 0.9); largest fidelity at the published p_S, for example 0.75 → 0.95 for (m, n) = (4, 1) at efficiency 0.95 | `applications/turek_opa_lossy.py` | `data/applications_turek_opa_lossy.json`, `logs/turek_opa_lossy.log` | 15 s |
+| Larsen et al., Nature 642, 587 (2025), and Aghaee Rad et al., Nature 638, 912 (2025): sources limited by the available squeezing | the designs are optimal at their squeezing (gain 1.000 for the patterns (3,3,3) and (4,4,4) at 10 dB and for the two-mode cell at 6 dB); a bound of 12 dB would give a factor of 1.46 for (3,3,3), the unbounded optimum 1.53 at 13.2 dB; the two-mode cell gains 1.55 at 10.6 dB | `applications/squeezing_limited.py` | `logs/squeezing_limited.log` | 1 s |
+| Hanamura et al., Phys. Rev. X 16, 021034 (2026): numerically optimized generators | starting from their "Reduced" generators, Newton's method gives 4.59, 3.84 and 7.44 % and 1.455×10⁻⁴ in 4 to 7 steps and about 1 ms, within 1 % of the success probabilities of their "Final" generators rebuilt from the printed parameters; on the Final generators it returns a gain of 1.0000 | `applications/hanamura_generators.py` (the times are machine dependent) | `logs/hanamura_generators.log` | 1 s |
+
+The parameters taken from each reference are listed in the docstrings of the scripts.
 
 ### Scans that take long
 
