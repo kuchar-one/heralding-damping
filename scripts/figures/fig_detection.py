@@ -11,7 +11,9 @@ Fig. S3 (a) Detector loss, permutation-symmetric sources s1 = s2 = s, nu12, patt
     which p_S has several local maxima, against the bound; markers at the right give the values without a bound
     (detection_etac.jsonl).
 Fig. S3 (b) The same sources with n = 24: relative gain of p_S at the best local maximum over the best point on the
-    symmetry axis, at the efficiencies 0.5 and 0.8 (detection_etac_gain_eta{0.5,0.8}.jsonl)."""
+    symmetry axis, at the efficiencies 0.5 and 0.8 (detection_etac_gain_eta{0.5,0.8}.jsonl).
+Fig. S3: each source (s, nu12) has its own color and marker, so that the figure does not rely on color alone; markers are
+    filled on solid lines (n = 8, eta = 0.8) and open on dashed lines (n = 24, eta = 0.5)."""
 import json, os, math, collections
 import numpy as np
 import matplotlib
@@ -72,6 +74,10 @@ plt.close(fig)
 # Fig. S3
 fig, axes = plt.subplots(1, 2, figsize=(6.4, 3.0))
 sel = [((-0.8, 16.0), 'C3'), ((-0.5, 32.0), 'C2'), ((-0.8, 3.0), 'C0'), ((-0.3, 32.0), 'C4')]
+smk = {(-0.8, 16.0): 'o', (-0.5, 32.0): 's', (-0.8, 3.0): '^', (-0.3, 32.0): 'D'}   # one marker per source
+def smkw(src, col, isrc, filled, first, last):    # markers every 5 dB from first + isrc, up to last (dB), on curves over 1..30 dB
+    return dict(marker=smk[src], markevery=list(range(first - 1 + isrc, last, 5)), ms=3.4, mec=col, mew=0.9,
+                mfc=col if filled else 'white')
 # (a)
 ax = axes[0]
 rows = read_jsonl(os.path.join(HERE, "detection_etac.jsonl"))
@@ -79,44 +85,47 @@ cells = collections.defaultdict(dict)
 for r in rows:
     cells[(r["s"], r["nu"], r["n"])][r["dB"]] = r["eta_c"]
 for isrc, ((sv, nu), col) in enumerate(sel):
-    for n, ls, mk, x0 in ((8, '-', 'o', 31.5), (24, '--', 's', 33.2)):
+    for n, ls, x0 in ((8, '-', 31.5), (24, '--', 33.2)):
         c = cells[(sv, nu, n)]
         dBs = np.arange(1, 31)
         y = np.array([np.nan if c.get(int(d)) is None else c.get(int(d)) for d in dBs])
-        ax.plot(dBs, y, color=col, ls=ls, lw=1.2)
+        ax.plot(dBs, y, color=col, ls=ls, lw=1.2, **smkw((sv, nu), col, isrc, n == 8, 6 if n == 8 else 8, 28))
         u = c.get(None)
         if u is not None:
-            ax.plot([x0 + 0.4 * isrc], [u], marker=mk, color=col, ms=4.5, mfc='white' if n == 24 else col, clip_on=False, ls='none')
+            ax.plot([x0 + 0.4 * isrc], [u], marker=smk[(sv, nu)], color=col, ms=4.5, mew=0.9, mfc='white' if n == 24 else col, clip_on=False, ls='none')
 ax.set_xlim(1, 35.2); ax.set_ylim(0, 1.12); ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
 ax.set_xticks([5, 10, 15, 20, 25, 30])
 ax.text(33.1, -0.035, r"$\infty$", ha='center', va='top', fontsize=10, transform=ax.get_xaxis_transform())
 ax.axvline(30.7, color='0.8', lw=0.6)
 ax.set_xlabel("squeezing bound (dB)"); ax.set_ylabel(r"$\eta_c$")
 ax.set_title("(a) several maxima, pattern $(n,n)$", fontsize=10)
-style = [Line2D([0], [0], color='0.3', ls='-', lw=1.2, marker='o', ms=4, mfc='0.3', label=r'$n=8$'),
-         Line2D([0], [0], color='0.3', ls='--', lw=1.2, marker='s', ms=4, mfc='white', label=r'$n=24$')]
+style = [Line2D([0], [0], color='0.3', ls='-', lw=1.2, marker='o', ms=3.4, mew=0.9, mfc='0.3', label=r'$n=8$'),
+         Line2D([0], [0], color='0.3', ls='--', lw=1.2, marker='o', ms=3.4, mew=0.9, mfc='white', label=r'$n=24$')]
 ax.legend(handles=style, loc='upper center', bbox_to_anchor=(0.45, 1.01), ncol=2, fontsize=8, handlelength=2.4, columnspacing=1.5, frameon=False)
-# the colors of the sources (s, nu12) are given by the legend of panel (b)
+# the colors and markers of the sources (s, nu12) are given by the legend of panel (b)
 
 # (b)
 ax = axes[1]
 for eta, ls in (("0.8", '-'), ("0.5", '--')):
     recs = read_jsonl(os.path.join(HERE, f"detection_etac_gain_eta{eta}.jsonl"))
     by = {(r["s"], r["nu"], r["n"], r["dB"]): r for r in recs}
-    for (sv, nu), col in sel:
+    for isrc, ((sv, nu), col) in enumerate(sel):
         dBs = np.arange(1, 31)
         g = []
         for d in dBs:
             r = by[(sv, nu, 24, int(d))]
             g.append(100 * (math.exp(r["lnp_best"] - r["lnp_axis"]) - 1) if r["n_max"] >= 2 else 0.0)
-        ax.plot(dBs, g, color=col, ls=ls, lw=1.2)
+        kw = smkw((sv, nu), col, isrc, eta == "0.8", 7, 25)
+        kw["markevery"] = [i for i in kw["markevery"] if g[i] > 0.5]       # no markers on the zero baseline
+        ax.plot(dBs, g, color=col, ls=ls, lw=1.2, **kw)
 ax.set_xlim(1, 30); ax.set_ylim(0, 160)
 ax.set_xlabel("squeezing bound (dB)"); ax.set_ylabel("gain over symmetric damping (%)")
 ax.set_title("(b) size of the effect, $n=24$", fontsize=10)
-leg1 = ax.legend(handles=[Line2D([0], [0], color='0.3', ls='--', lw=1.2, label=r'$\eta=0.5$'), Line2D([0], [0], color='0.3', ls='-', lw=1.2, label=r'$\eta=0.8$')],
+leg1 = ax.legend(handles=[Line2D([0], [0], color='0.3', ls='--', lw=1.2, marker='o', ms=3.4, mew=0.9, mfc='white', label=r'$\eta=0.5$'),
+                          Line2D([0], [0], color='0.3', ls='-', lw=1.2, marker='o', ms=3.4, mew=0.9, mfc='0.3', label=r'$\eta=0.8$')],
                  loc='upper right', fontsize=8, handlelength=2.2, frameon=False)
 ax.add_artist(leg1)
-ax.legend(handles=[Line2D([0], [0], color=col, lw=1.6, label=f"$({sv},{nu:g})$") for (sv, nu), col in sel], loc='upper right',
+ax.legend(handles=[Line2D([0], [0], color=col, lw=1.6, marker=smk[(sv, nu)], ms=4, mew=0.9, mfc=col, label=f"$({sv},{nu:g})$") for (sv, nu), col in sel], loc='upper right',
           bbox_to_anchor=(1.0, 0.78), fontsize=8, handlelength=1.4, frameon=False, title=r'$(s,\nu_{12})$', title_fontsize=8)
 
 fig.tight_layout(w_pad=0.6)
