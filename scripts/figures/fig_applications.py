@@ -11,15 +11,15 @@ applications_turek_opa_lossy.json.
 (c) gain of the damping optimum with ideal detection, and the largest gain at the fidelity of the published source
     for detectors of efficiency 0.99, 0.95 and 0.90.
 applications_chain_bound.pdf, two panels:
-(a) iterated amplifier scheme of Erkilic et al., npj Quantum Inf. 12, 157 (2026), one photon per round: ratio of the
-    heralding probabilities of the single round and of the chain of R rounds, (sum_j a_j^2)^R / (R! prod_j a_j^2) with
-    a_j = tanh(xi) / cosh(xi)^(R-j), for xi = 0.3541 (the ratio does not depend on the seed), and its lower limit
-    R^R / R! for equal couplings;
+(a) iterated amplifier scheme of Erkilic et al., npj Quantum Inf. 12, 157 (2026), six and seven rounds with one photon
+    per round: gain of the chain with re-tuned amplifier gains and seed (the bounded damping optimum) over the
+    published chain against the squeezing bound, from the squeezing of the design; data
+    applications_erkilic_chain.json;
 (b) sources limited by the available squeezing (Larsen et al., Nature 642, 587 (2025), three patterns; Aghaee Rad et
     al., Nature 638, 912 (2025), n = 2): gain of the bounded damping optimum over the design against the squeezing
     bound; data applications_squeezing_limited.json.
 Every series has its own marker or line style, so that the figures do not rely on color alone."""
-import json, math, os
+import json, os
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -81,21 +81,16 @@ print(f"  equal-fidelity optima, all efficiencies: squeezing between {min(allsq)
       f" largest fidelity at the published p_S {min(lossy[k]['0.95']['equal p_S']['F'] for k in keys):.3f} to {max(lossy[k]['0.95']['equal p_S']['F'] for k in keys):.3f}")
 
 # ---------------------------------------------------------------- iterated amplifier scheme; squeezing-limited sources
-XI = 0.3541
-def chain_ratio(R, xi=XI):
-    a2 = (np.tanh(xi) / np.cosh(xi) ** (R - np.arange(1, R + 1))) ** 2
-    return a2.sum() ** R / (math.factorial(R) * a2.prod())
-Rs = np.arange(1, 9)
-ratio = np.array([chain_ratio(R) for R in Rs]); equal = np.array([R ** R / math.factorial(R) for R in Rs])
+chain = load("applications_erkilic_chain.json")
 fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.5))
 ax = axes[0]
-ax.plot(Rs, equal, 'k--', lw=1.0, marker='x', ms=4, label=r"equal couplings, $R^R/R!$")
-ax.plot(Rs, ratio, '-', color='C0', lw=1.0, marker='o', ms=4.5, mfc='white', mec='C0', mew=0.9, label=rf"$\xi={XI}$")
-sel = np.isin(Rs, (6, 7))
-ax.plot(Rs[sel], ratio[sel], 'o', ms=4.5, color='C0', label="settings of the reference")
-for R, v in zip(Rs[sel], ratio[sel]):
-    ax.annotate(f"{v:.1f}", (R, v), textcoords="offset points", xytext=(-5, 4), ha='right', fontsize=7)
-ax.set_yscale('log'); ax.set_xlabel(r"number of rounds $R$"); ax.set_ylabel(r"$p_S^{\rm single}/p_S^{\rm chain}$")
+for key, (col, ls, mk) in {"6": ('C0', '-', 'o'), "7": ('C1', '--', 's')}.items():
+    c = chain[key]
+    b, g = np.array(c["bound_dB"]), np.array(c["gain"])
+    ax.plot(b, g, color=col, ls=ls, lw=1.2, marker=mk, markevery=10, ms=3.8, mfc='white', mec=col, mew=0.9, label=rf"$R={key}$ rounds")
+    ax.plot(b[0], g[0], mk, ms=4.5, color=col)
+    ax.annotate(f"{g[0]:.2f}", (b[0], g[0]), textcoords="offset points", xytext=(0, -11), ha='center', fontsize=7)
+ax.set_xlabel("squeezing bound (dB)"); ax.set_ylabel(r"gain $p_S^{\max}(\mu)\,/\,p_S$"); ax.set_xlim(8.5, 18.2); ax.set_ylim(0.5, 5.4)
 ax.legend(loc='upper left', frameon=False); ax.set_title("(a)", loc='left', pad=3)
 ax = axes[1]
 curves = load("applications_squeezing_limited.json")
@@ -111,7 +106,10 @@ fig.tight_layout(pad=0.3, w_pad=1.5)
 out = output_path("figures/applications_chain_bound.pdf")
 fig.savefig(out)
 print("applications_chain_bound.pdf")
-print("  (a) R:", " ".join(str(R) for R in Rs)); print(f"      ratio for xi = {XI}:", " ".join(f"{v:.4g}" for v in ratio)); print("      R^R / R!:", " ".join(f"{v:.4g}" for v in equal))
+for key, c in chain.items():
+    at = lambda d: c["gain"][int(np.argmin(np.abs(np.array(c["bound_dB"]) - d)))]
+    print(f"  (a) {key} rounds: design {c['design_dB']:.2f} dB, gain {c['gain'][0]:.3f} at the squeezing of the design, {at(12.0):.3f} at 12 dB,"
+          f" {c['gain'][-1]:.3f} from {c['unbounded_dB']:.2f} dB")
 for key in styles:
     c = curves[key]
     at = lambda d: c["gain"][int(np.argmin(np.abs(np.array(c["bound_dB"]) - d)))]

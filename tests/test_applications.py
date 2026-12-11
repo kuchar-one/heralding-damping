@@ -1,8 +1,7 @@
 """Applications to published schemes (scripts/applications/): the circuit helpers and exact amplitudes against the
-brute-force Fock construction, the lossy heralded state against fidelity_tools, the single round against the iterated
-amplifier chain with ideal and lossy detectors, and the reproduced probabilities and optima of the published schemes."""
+brute-force Fock construction, the lossy heralded state against fidelity_tools, the iterated amplifier chain and its
+re-tuned form with ideal and lossy detectors, and the reproduced probabilities and optima of the published schemes."""
 import sys
-from math import factorial
 
 import numpy as np
 
@@ -63,37 +62,52 @@ def test_lossy_herald_against_fidelity_tools():
     assert L.evaluate(np.array([40.0, 40.0]), 0.9)[0] == 0.0                         # outside the admissible set
 
 
-def test_single_round_against_chain():
-    k, r, xi = 3, 0.35, 0.5
+def test_chain_closed_forms_and_retuning():
+    k, r, xi = 3, 0.35, np.array([0.5, 0.4, 0.3])
     A = erkilic_chain.chain_matrix(k, r, xi)
-    c, t = np.cosh(xi), np.tanh(xi)
-    A00, a = -np.tanh(r) / c ** (2 * k), np.array([t / c ** (k - j) for j in range(1, k + 1)])
+    A00, a = erkilic_chain.couplings(k, r, xi)
     assert np.allclose(np.abs(A), np.abs(erkilic_chain.star(A00, a)), atol=1e-13)
-    a1 = np.sqrt((a ** 2).sum())
-    assert np.isclose(a1 ** 2, 1 - c ** (-2 * k))
-    A1 = erkilic_chain.star(A00, [a1])
-    assert np.allclose(np.linalg.svd(A, compute_uv=False)[:2], np.linalg.svd(A1, compute_uv=False))
+    a2 = (a ** 2).sum()
+    assert np.isclose(a2, 1 - 1 / np.prod(np.cosh(xi)) ** 2)
+    r_back, xi_back = erkilic_chain.chain_parameters(A00, a)
+    assert np.isclose(r_back, r) and np.allclose(xi_back, xi)
     for n, eta in (((1, 1, 1), 0.9), ((2, 1, 3), 0.8)):
-        N = sum(n)
-        ratio = a1 ** (2 * N) * np.prod([factorial(x) for x in n]) / (factorial(N) * np.prod(a ** (2 * np.array(n))))
-        p_chain, psi_chain = ap.heralded(A, None, n)
-        p_single, psi_single = ap.heralded(A1, None, (N,))
-        L = min(len(psi_chain), len(psi_single))
-        assert ratio >= 1 and np.isclose(p_single / p_chain, ratio) and abs(abs(np.vdot(psi_chain[:L], psi_single[:L])) - 1) < 1e-9
-        chain = ap.LossyHerald(erkilic_chain.star(A00, a), None, n, extra=16, K0=80).evaluate(np.zeros(k), eta)
-        single = ap.LossyHerald(A1, None, (N,), extra=48, K0=80).evaluate(np.zeros(1), eta)
-        closed = erkilic_chain.mixtures(A00, a, n, eta, eta, extra=48, K0=80)
-        assert np.allclose(chain, closed[0], rtol=1e-8) and np.allclose(single, closed[1], rtol=1e-8)
-        assert np.isclose(single[1], chain[1], rtol=1e-8) and np.isclose(single[0] / chain[0], ratio, rtol=1e-8)   # same state, same ratio under loss
+        # a damped source is again a chain, and it heralds the same state
+        theta = np.array([0.3, -0.2, 0.1])
+        Ad = damped_matrix(A.astype(complex), theta)[0]
+        r_new, xi_new = erkilic_chain.chain_parameters(Ad[0, 0].real, np.abs(Ad[0, 1:]))
+        Ac = erkilic_chain.chain_matrix(k, r_new, xi_new)
+        assert np.allclose(np.abs(Ac), np.abs(Ad), atol=1e-12)
+        (p0, psi0), (p1, psi1) = ap.heralded(A, None, n), ap.heralded(Ac, None, n)
+        L = min(len(psi0), len(psi1))
+        assert abs(abs(np.vdot(psi0[:L], psi1[:L])) - 1) < 1e-9 and np.isclose(p1 / p0, ap.gain(A, n, theta))
+        # p_S is proportional to prod_j a_j^(2 n_j) at fixed a^2, with ideal and with lossy detectors
+        b = np.sqrt(a2 * np.array(n) / sum(n))                                   # the best couplings at the same a^2
+        ratio = np.prod((b / a) ** (2 * np.array(n)))
+        assert ratio >= 1 and np.isclose(ap.heralded(erkilic_chain.star(A00, b), None, n)[0] / p0, ratio)
+        brute = ap.LossyHerald(erkilic_chain.star(A00, a), None, n, extra=16, K0=80).evaluate(np.zeros(k), eta)
+        closed, closed_b = erkilic_chain.mixture(A00, a, n, eta, extra=48, K0=80), erkilic_chain.mixture(A00, b, n, eta, extra=48, K0=80)
+        assert np.allclose(brute, closed, rtol=1e-8)
+        assert np.isclose(closed_b[1], closed[1], rtol=1e-10) and np.isclose(closed_b[0] / closed[0], ratio, rtol=1e-10)   # same mixed state, same gain
 
 
 def test_erkilic_numbers():
-    for (k, r, p_paper), ratio in zip(erkilic_chain.CASES, (73.90, 201.58)):
+    for (k, r, p_paper), gain, gain12, free in zip(erkilic_chain.CASES, (1.1405, 1.2337), (3.323, 2.584), (5.032, 4.695)):
+        n = [1] * k
         A = erkilic_chain.chain_matrix(k, r)
-        p_chain = ap.heralded(A, None, [1] * k)[0]
-        a1 = np.sqrt((np.abs(A[0, 1:]) ** 2).sum())
-        p_single = ap.heralded(erkilic_chain.star(A[0, 0].real, [a1]), None, [k])[0]
-        assert abs(p_chain / p_paper - 1) < 0.02 and abs(p_single / p_chain - ratio) < 0.01
+        A00, a = erkilic_chain.couplings(k, r)
+        own = float(ap.squeezings_dB(A)[0])
+        assert abs(ap.heralded(A, None, n)[0] / p_paper - 1) < 0.02
+        theta = ap.optimum(A, n, bound_dB=own)
+        Ad = damped_matrix(A.astype(complex), theta)[0]
+        a2 = (a ** 2).sum()
+        assert np.allclose(np.abs(Ad[0, 1:]), np.sqrt(a2 / k), rtol=1e-6)        # equal couplings at the squeezing of the design
+        assert np.isclose(erkilic_chain.chain_parameters(Ad[0, 0].real, np.abs(Ad[0, 1:]))[0], r, rtol=1e-6)   # same seed
+        assert abs(ap.gain(A, n, theta) - gain) < 1e-3 and np.isclose(ap.gain(A, n, theta), (a2 / k) ** k / np.prod(a ** 2), rtol=1e-6)
+        assert abs(ap.gain(A, n, ap.optimum(A, n, bound_dB=12.0)) - gain12) < 2e-3
+        theta = ap.optimum(A, n)
+        assert abs(ap.gain(A, n, theta) - free) < 2e-3
+        assert np.allclose(mean_photon_numbers(damped_matrix(A.astype(complex), theta)[0])[1:].real, 1.0, atol=1e-6)
 
 
 def test_turek_table_and_optimum():
