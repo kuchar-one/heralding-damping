@@ -242,7 +242,7 @@ with ideal photon-number-resolving detectors unless the row says otherwise.
 
 | scheme | result | script | output | time |
 | --- | --- | --- | --- | --- |
-| Erkılıç et al., npj Quantum Inf. 12, 157 (2026): iterated amplifier scheme, six and seven rounds | their probabilities 1.55×10⁻⁴ and 5.5×10⁻⁵ reproduced (1.559×10⁻⁴, 5.609×10⁻⁵); one round with one PNR detector on the same seed heralds the same state with p_S = 1.15 % and 1.13 %, a factor of 73.9 and 201.6, at the same largest normal-mode squeezing (9.25 and 10.18 dB); re-optimizing the chain alone gives 14 % and 23 %; with detectors of equal efficiency both schemes herald the same mixed state, so the factors hold at every efficiency (65 and 179 if the single detector has 0.90 against 0.95) | `applications/erkilic_chain.py` | `logs/erkilic_chain.log` | 1 s |
+| Erkılıç et al., npj Quantum Inf. 12, 157 (2026): iterated amplifier scheme, six and seven rounds with one photon per round | their probabilities 1.55×10⁻⁴ and 5.5×10⁻⁵ reproduced (1.559×10⁻⁴, 5.609×10⁻⁵); every damped source is again a chain with other amplifier gains and seed; at the squeezing of the design (9.25 and 10.18 dB) the optimum has equal couplings, the same seed and gains that decrease along the chain, and p_S grows by a factor of 1.14 and 1.23 (the same factors for detectors of equal efficiency, which then herald the same mixed state); a bound of 12 dB gives 3.3 and 2.6, the unbounded optimum 5.0 and 4.7 at 16.4 and 17.1 dB | `applications/erkilic_chain.py` | `data/applications_erkilic_chain.json` (gain against the squeezing bound, from the squeezing of the design and then in steps of 0.1 dB), `logs/erkilic_chain.log` | 4 s |
 | Turek, Sun and Yao, arXiv:2605.23617, Table V: amplifier with a heralded Fock-state idler | the eight values of P_Fock P_sv reproduced within 1 %; gains between 3.2 and 2.3×10⁵, of which 3 to 1.2×10⁴ come from the pump of the Fock-state source alone and up to 19 from the joint optimization; the largest squeezing falls from 14.7 dB to between 8.3 and 14.5 dB | `applications/turek_opa.py` | `data/applications_turek_opa.json`, `logs/turek_opa.log` | 1 s |
 | the same sources with detectors of efficiency 0.99, 0.98, 0.95 and 0.90 | largest p_S at the fidelity of the published source: factors between 2.3 and 8×10³ (2.7 to 8×10³ at efficiency 0.9); largest fidelity at the published p_S, for example 0.75 → 0.95 for (m, n) = (4, 1) at efficiency 0.95 | `applications/turek_opa_lossy.py` | `data/applications_turek_opa_lossy.json`, `logs/turek_opa_lossy.log` | 15 s |
 | Larsen et al., Nature 642, 587 (2025), and Aghaee Rad et al., Nature 638, 912 (2025): sources limited by the available squeezing | the designs are optimal at their squeezing (gain 1.000 for the patterns (3,3,3) and (4,4,4) at 10 dB and for the two-mode cell at 6 dB); a bound of 12 dB would give a factor of 1.46 for (3,3,3), the unbounded optimum 1.53 at 13.2 dB; the two-mode cell gains 1.55 at 10.6 dB | `applications/squeezing_limited.py` | `data/applications_squeezing_limited.json` (gain against the squeezing bound in steps of 0.1 dB), `logs/squeezing_limited.log` | 5 s |
@@ -253,8 +253,8 @@ The parameters taken from each reference are listed in the docstrings of the scr
 `figures/fig_applications.py` (2 s) draws two figures from these data, with the plotted numbers in
 `logs/fig_applications.log`: `figures/applications_fock_idler.pdf` (Turek, Sun and Yao: heralding probability, largest
 squeezing and gain for the eight settings, with ideal and with lossy detectors) and
-`figures/applications_chain_bound.pdf` (Erkılıç et al.: ratio of the single round to the chain against the number of
-rounds; Larsen et al. and Aghaee Rad et al.: gain against the squeezing bound).
+`figures/applications_chain_bound.pdf` (gain against the squeezing bound: the re-tuned chain of Erkılıç et al., and the
+sources of Larsen et al. and Aghaee Rad et al.).
 
 ### Scans that take long
 

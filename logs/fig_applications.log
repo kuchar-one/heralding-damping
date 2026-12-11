@@ -10,9 +10,8 @@ applications_fock_idler.pdf (settings (1,1) (1,2) (1,3) (1,4) (2,2) (3,1) (4,1) 
       equal fidelity, eta = 0.90: 6.467 4.414 3.352 2.738 42.73 164.3 8289 6713
   equal-fidelity optima, all efficiencies: squeezing between 5.69 and 11.82 dB; eta = 0.95: fidelity of the published source 0.747 to 0.966, largest fidelity at the published p_S 0.853 to 0.990
 applications_chain_bound.pdf
-  (a) R: 1 2 3 4 5 6 7 8
-      ratio for xi = 0.3541: 1 2.008 4.568 11.08 28.08 73.9 201.6 569.8
-      R^R / R!: 1 2 4.5 10.67 26.04 64.8 163.4 416.1
+  (a) 6 rounds: design 9.25 dB, gain 1.140 at the squeezing of the design, 3.323 at 12 dB, 5.032 from 16.38 dB
+  (a) 7 rounds: design 10.18 dB, gain 1.234 at the squeezing of the design, 2.584 at 12 dB, 4.695 from 17.12 dB
   (b) larsen 3,3,3: design 10.00 dB, gain 1.000 at the bound of the design, 1.464 at 12 dB, 1.535 from 13.16 dB
   (b) larsen 4,4,4: design 10.00 dB, gain 1.000 at the bound of the design, 2.013 at 12 dB, 2.546 from 14.51 dB
   (b) larsen 3,3,5: design 10.00 dB, gain 1.029 at the bound of the design, 1.862 at 12 dB, 2.218 from 14.41 dB
